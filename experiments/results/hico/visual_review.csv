@@ -1,0 +1,11 @@
+image_id,error_change,class,visual_observation
+HICO_test2015_00002407,FN removed,person,Partly visible occupant through the rally car windshield.
+HICO_test2015_00004178,FP introduced,bicycle,Frame encloses a wheel and part of a bicycle at the right image edge.
+HICO_test2015_00007013,FP introduced,person,Frame encloses a visible person inside a reproduced newspaper photo; the printed-image setting complicates object annotation.
+HICO_test2015_00001589,FP introduced,person,Standing person by the car is visible inside the box.
+HICO_test2015_00003833,FN removed,elephant,Annotated box covers an overlapping elephant region behind a foreground person.
+HICO_test2015_00007543,FP introduced,person,Frame encloses a bystander behind the central cycling group.
+HICO_test2015_00008324,FP introduced,bicycle,Small bicycle-like shape is visible in the printed background; instance boundary is uncertain.
+HICO_test2015_00002675,FP introduced,bicycle,Frame is largely over the loaded cart and spans part of a cycle-shaped assembly.
+HICO_test2015_00005977,FP introduced,person,Frame encloses a distant person on the stairs.
+HICO_test2015_00006638,FP introduced,wine glass,Frame covers a hand and transparent glass-like reflections; the exact instance boundary is ambiguous.

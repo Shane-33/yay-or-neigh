@@ -1,0 +1,1711 @@
+{
+  "counts": {
+    "test": 1544,
+    "fit": 140,
+    "val": 60
+  },
+  "object_three_classes": {
+    "B2_phrase_only": {
+      "mAP50": 0.14094472960018153,
+      "macro_recall_at_80_precision": 0.0,
+      "per_class": {
+        "person": {
+          "ap": 0.10009473213854189,
+          "n_gt": 1502,
+          "n_pred": 15819,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.13515326906330244
+        },
+        "horse": {
+          "ap": 0.2866243503478798,
+          "n_gt": 636,
+          "n_pred": 11125,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.13621685553601617
+        },
+        "bicycle": {
+          "ap": 0.03611510631412291,
+          "n_gt": 200,
+          "n_pred": 10943,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.1753470219214193
+        }
+      }
+    },
+    "B0_nms": {
+      "mAP50": 0.8661240532619526,
+      "macro_recall_at_80_precision": 0.8504507616678808,
+      "per_class": {
+        "person": {
+          "ap": 0.7952446024516416,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7829560585885486,
+          "ece": 0.13975359216699967
+        },
+        "horse": {
+          "ap": 0.9480745448826523,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9433962264150944,
+          "ece": 0.08548972196246728
+        },
+        "bicycle": {
+          "ap": 0.855053012451564,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.825,
+          "ece": 0.10169809641942897
+        }
+      }
+    },
+    "B0_calibrated": {
+      "mAP50": 0.8661333486052181,
+      "macro_recall_at_80_precision": 0.8504507616678808,
+      "per_class": {
+        "person": {
+          "ap": 0.7952724884814378,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7829560585885486,
+          "ece": 0.05925270348384875
+        },
+        "horse": {
+          "ap": 0.9480745448826523,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9433962264150944,
+          "ece": 0.06482053384504806
+        },
+        "bicycle": {
+          "ap": 0.855053012451564,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.825,
+          "ece": 0.06406297708547058
+        }
+      }
+    },
+    "B4_scene": {
+      "mAP50": 0.8539206123084746,
+      "macro_recall_at_80_precision": 0.8358187964614615,
+      "per_class": {
+        "person": {
+          "ap": 0.7913774166226608,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7756324900133156,
+          "ece": 0.07650703806240979
+        },
+        "horse": {
+          "ap": 0.942921133047211,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9418238993710691,
+          "ece": 0.05834304158191873
+        },
+        "bicycle": {
+          "ap": 0.8274632872555523,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.79,
+          "ece": 0.03880338971364892
+        }
+      }
+    },
+    "B5_npmi": {
+      "mAP50": 0.8713320096472948,
+      "macro_recall_at_80_precision": 0.8572450150323677,
+      "per_class": {
+        "person": {
+          "ap": 0.8054982966827393,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7836218375499334,
+          "ece": 0.055706443405828004
+        },
+        "horse": {
+          "ap": 0.9465946610687956,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9481132075471698,
+          "ece": 0.06486691974592905
+        },
+        "bicycle": {
+          "ap": 0.8619030711903496,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.84,
+          "ece": 0.07241655530625714
+        }
+      }
+    },
+    "B6_B7_always": {
+      "mAP50": 0.8602040329263941,
+      "macro_recall_at_80_precision": 0.8324284880815794,
+      "per_class": {
+        "person": {
+          "ap": 0.7862424380263885,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7623169107856191,
+          "ece": 0.08291452636890863
+        },
+        "horse": {
+          "ap": 0.9488677586348826,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9449685534591195,
+          "ece": 0.048170492212641865
+        },
+        "bicycle": {
+          "ap": 0.8455019021179113,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.79,
+          "ece": 0.03952882087238275
+        }
+      }
+    },
+    "RQ4_layout_rule": {
+      "mAP50": 0.8554622886184761,
+      "macro_recall_at_80_precision": 0.8298552733322726,
+      "per_class": {
+        "person": {
+          "ap": 0.7884529250583308,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7643142476697736,
+          "ece": 0.09016591437536413
+        },
+        "horse": {
+          "ap": 0.9465162362108812,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.940251572327044,
+          "ece": 0.06634840970365527
+        },
+        "bicycle": {
+          "ap": 0.8314177045862162,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.785,
+          "ece": 0.047291941354414016
+        }
+      }
+    },
+    "RQ4_gate_without_CCA": {
+      "mAP50": 0.8619349968869748,
+      "macro_recall_at_80_precision": 0.839487238538692,
+      "per_class": {
+        "person": {
+          "ap": 0.7929531969746655,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7716378162450066,
+          "ece": 0.08018301757028426
+        },
+        "horse": {
+          "ap": 0.9489008267218378,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9418238993710691,
+          "ece": 0.05012149122656373
+        },
+        "bicycle": {
+          "ap": 0.8439509669644211,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.805,
+          "ece": 0.03901892790228037
+        }
+      }
+    },
+    "RQ4_gate_with_CCA": {
+      "mAP50": 0.8620458785113737,
+      "macro_recall_at_80_precision": 0.840011347553367,
+      "per_class": {
+        "person": {
+          "ap": 0.793185011991773,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7716378162450066,
+          "ece": 0.080203729431039
+        },
+        "horse": {
+          "ap": 0.9489232861480015,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9433962264150944,
+          "ece": 0.05008285709798037
+        },
+        "bicycle": {
+          "ap": 0.8440293373943466,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.805,
+          "ece": 0.039014853905532776
+        }
+      }
+    },
+    "RQ4_gate_with_mean_CCA": {
+      "mAP50": 0.8620323512001691,
+      "macro_recall_at_80_precision": 0.840011347553367,
+      "per_class": {
+        "person": {
+          "ap": 0.7931713874806169,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7716378162450066,
+          "ece": 0.08020566844419644
+        },
+        "horse": {
+          "ap": 0.9489324038255315,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9433962264150944,
+          "ece": 0.05008937161959533
+        },
+        "bicycle": {
+          "ap": 0.8439932622943589,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.805,
+          "ece": 0.039029865962806165
+        }
+      }
+    },
+    "RQ4_candidate_oracle": {
+      "mAP50": 0.8802479449801797,
+      "macro_recall_at_80_precision": 0.862189128680976,
+      "per_class": {
+        "person": {
+          "ap": 0.8240127674373197,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.8055925432756325,
+          "ece": 0.07126737290258736
+        },
+        "horse": {
+          "ap": 0.9571766373288585,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9559748427672956,
+          "ece": 0.044724750539347706
+        },
+        "bicycle": {
+          "ap": 0.8595544301743608,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.825,
+          "ece": 0.037546246529363794
+        }
+      }
+    },
+    "B1_soft_nms": {
+      "mAP50": 0.8675367546609462,
+      "macro_recall_at_80_precision": 0.852584562302674,
+      "per_class": {
+        "person": {
+          "ap": 0.7900548466450201,
+          "n_gt": 1502,
+          "n_pred": 11979,
+          "recall_at_80_precision": 0.7696404793608522,
+          "ece": 0.1143709669271829
+        },
+        "horse": {
+          "ap": 0.9492433189375022,
+          "n_gt": 636,
+          "n_pred": 4110,
+          "recall_at_80_precision": 0.9481132075471698,
+          "ece": 0.0816571727082979
+        },
+        "bicycle": {
+          "ap": 0.8633120984003161,
+          "n_gt": 200,
+          "n_pred": 1834,
+          "recall_at_80_precision": 0.84,
+          "ece": 0.08282338806214139
+        }
+      }
+    }
+  },
+  "object_eight_classes": {
+    "B0_nms": {
+      "mAP50": 0.6223180926493711,
+      "macro_recall_at_80_precision": 0.47451612563724166,
+      "per_class": {
+        "person": {
+          "ap": 0.7952446024516416,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7829560585885486,
+          "ece": 0.13975359216699967
+        },
+        "bicycle": {
+          "ap": 0.855053012451564,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.825,
+          "ece": 0.10169809641942897
+        },
+        "car": {
+          "ap": 0.40511162983707244,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0078125,
+          "ece": 0.195007825730058
+        },
+        "dog": {
+          "ap": 0.7499286650896734,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.7351598173515982,
+          "ece": 0.08987260165905679
+        },
+        "horse": {
+          "ap": 0.9480745448826523,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9433962264150944,
+          "ece": 0.08548972196246728
+        },
+        "bottle": {
+          "ap": 0.10457556149472882,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.029411764705882353,
+          "ece": 0.10083971601594144
+        },
+        "couch": {
+          "ap": 0.6916163297698085,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.4723926380368098,
+          "ece": 0.023560266324353426
+        },
+        "chair": {
+          "ap": 0.4289403952178277,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.10989161819482036
+        }
+      }
+    },
+    "B0_calibrated": {
+      "mAP50": 0.6223215784030955,
+      "macro_recall_at_80_precision": 0.47451612563724166,
+      "per_class": {
+        "person": {
+          "ap": 0.7952724884814378,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7829560585885486,
+          "ece": 0.05925270348384875
+        },
+        "bicycle": {
+          "ap": 0.855053012451564,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.825,
+          "ece": 0.06406297708547058
+        },
+        "car": {
+          "ap": 0.40511162983707244,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0078125,
+          "ece": 0.031003284292572538
+        },
+        "dog": {
+          "ap": 0.7499286650896734,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.7351598173515982,
+          "ece": 0.03805767497331457
+        },
+        "horse": {
+          "ap": 0.9480745448826523,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9433962264150944,
+          "ece": 0.06482053384504806
+        },
+        "bottle": {
+          "ap": 0.10457556149472882,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.029411764705882353,
+          "ece": 0.0073849978569839984
+        },
+        "couch": {
+          "ap": 0.6916163297698085,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.4723926380368098,
+          "ece": 0.1525676095341065
+        },
+        "chair": {
+          "ap": 0.4289403952178277,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.018032686429498918
+        }
+      }
+    },
+    "B4_scene": {
+      "mAP50": 0.5720641728529953,
+      "macro_recall_at_80_precision": 0.42378615808180387,
+      "per_class": {
+        "person": {
+          "ap": 0.7913774166226608,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7756324900133156,
+          "ece": 0.07650703806240979
+        },
+        "bicycle": {
+          "ap": 0.8274632872555523,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.79,
+          "ece": 0.03880338971364892
+        },
+        "car": {
+          "ap": 0.3620380566670204,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.016160933884310048
+        },
+        "dog": {
+          "ap": 0.7147487845131456,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.6073059360730594,
+          "ece": 0.06871904444202398
+        },
+        "horse": {
+          "ap": 0.942921133047211,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9418238993710691,
+          "ece": 0.05834304158191873
+        },
+        "bottle": {
+          "ap": 0.08502449789104459,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.01350300653976494
+        },
+        "couch": {
+          "ap": 0.4839489126837012,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.19631901840490798,
+          "ece": 0.2603867441655625
+        },
+        "chair": {
+          "ap": 0.36899129414362647,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.07920792079207921,
+          "ece": 0.019578219496119133
+        }
+      }
+    },
+    "B5_npmi": {
+      "mAP50": 0.6431343448191568,
+      "macro_recall_at_80_precision": 0.4922562756892914,
+      "per_class": {
+        "person": {
+          "ap": 0.8054982966827393,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7836218375499334,
+          "ece": 0.055706443405828004
+        },
+        "bicycle": {
+          "ap": 0.8619030711903496,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.84,
+          "ece": 0.07241655530625714
+        },
+        "car": {
+          "ap": 0.45371561756038686,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0234375,
+          "ece": 0.02126612867593339
+        },
+        "dog": {
+          "ap": 0.7417048024840366,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.726027397260274,
+          "ece": 0.04620529688802727
+        },
+        "horse": {
+          "ap": 0.9465946610687956,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9481132075471698,
+          "ece": 0.06486691974592905
+        },
+        "bottle": {
+          "ap": 0.14045391327880485,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.029411764705882353,
+          "ece": 0.00860173485194968
+        },
+        "couch": {
+          "ap": 0.7057059254963455,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.4785276073619632,
+          "ece": 0.14859736150422875
+        },
+        "chair": {
+          "ap": 0.48949847079179604,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.10891089108910891,
+          "ece": 0.016402561967107106
+        }
+      }
+    },
+    "B6_B7_always": {
+      "mAP50": 0.5620251296827644,
+      "macro_recall_at_80_precision": 0.3619893496101674,
+      "per_class": {
+        "person": {
+          "ap": 0.7862424380263885,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7623169107856191,
+          "ece": 0.08291452636890863
+        },
+        "bicycle": {
+          "ap": 0.8455019021179113,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.79,
+          "ece": 0.03952882087238275
+        },
+        "car": {
+          "ap": 0.36879498324688975,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.013219906254721931
+        },
+        "dog": {
+          "ap": 0.6980266573372002,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.2009132420091324,
+          "ece": 0.0908564720408287
+        },
+        "horse": {
+          "ap": 0.9488677586348826,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9449685534591195,
+          "ece": 0.048170492212641865
+        },
+        "bottle": {
+          "ap": 0.06952351210373994,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.01303550631733292
+        },
+        "couch": {
+          "ap": 0.4525110294059055,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.17791411042944785,
+          "ece": 0.2841422571817983
+        },
+        "chair": {
+          "ap": 0.3267327565891979,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.019801980198019802,
+          "ece": 0.017897125229278405
+        }
+      }
+    },
+    "RQ4_layout_rule": {
+      "mAP50": 0.5726423014692458,
+      "macro_recall_at_80_precision": 0.421549836908358,
+      "per_class": {
+        "person": {
+          "ap": 0.7884529250583308,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7643142476697736,
+          "ece": 0.09016591437536413
+        },
+        "bicycle": {
+          "ap": 0.8314177045862162,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.785,
+          "ece": 0.047291941354414016
+        },
+        "car": {
+          "ap": 0.3620380566670204,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.016160933884310048
+        },
+        "dog": {
+          "ap": 0.7147487845131456,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.6073059360730594,
+          "ece": 0.06871904444202398
+        },
+        "horse": {
+          "ap": 0.9465162362108812,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.940251572327044,
+          "ece": 0.06634840970365527
+        },
+        "bottle": {
+          "ap": 0.08502449789104459,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.01350300653976494
+        },
+        "couch": {
+          "ap": 0.4839489126837012,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.19631901840490798,
+          "ece": 0.2603867441655625
+        },
+        "chair": {
+          "ap": 0.36899129414362647,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.07920792079207921,
+          "ece": 0.019578219496119133
+        }
+      }
+    },
+    "RQ4_gate_without_CCA": {
+      "mAP50": 0.5662607759669134,
+      "macro_recall_at_80_precision": 0.4030919935480424,
+      "per_class": {
+        "person": {
+          "ap": 0.7929531969746655,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7716378162450066,
+          "ece": 0.08018301757028426
+        },
+        "bicycle": {
+          "ap": 0.8439509669644211,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.805,
+          "ece": 0.03901892790228037
+        },
+        "car": {
+          "ap": 0.3654093683820134,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.014269929877909926
+        },
+        "dog": {
+          "ap": 0.702950628185053,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.4840182648401826,
+          "ece": 0.083780946745745
+        },
+        "horse": {
+          "ap": 0.9489008267218378,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9418238993710691,
+          "ece": 0.05012149122656373
+        },
+        "bottle": {
+          "ap": 0.07340791102179445,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.013141258545095569
+        },
+        "couch": {
+          "ap": 0.46169623882264277,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.20245398773006135,
+          "ece": 0.27416177574053047
+        },
+        "chair": {
+          "ap": 0.34081707066287953,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.019801980198019802,
+          "ece": 0.01840666965029223
+        }
+      }
+    },
+    "RQ4_gate_with_CCA": {
+      "mAP50": 0.5663023565760631,
+      "macro_recall_at_80_precision": 0.40328853442854556,
+      "per_class": {
+        "person": {
+          "ap": 0.793185011991773,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7716378162450066,
+          "ece": 0.080203729431039
+        },
+        "bicycle": {
+          "ap": 0.8440293373943466,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.805,
+          "ece": 0.039014853905532776
+        },
+        "car": {
+          "ap": 0.3654093683820134,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.014269929877909926
+        },
+        "dog": {
+          "ap": 0.702950628185053,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.4840182648401826,
+          "ece": 0.083780946745745
+        },
+        "horse": {
+          "ap": 0.9489232861480015,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9433962264150944,
+          "ece": 0.05008285709798037
+        },
+        "bottle": {
+          "ap": 0.07340791102179445,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.013141258545095569
+        },
+        "couch": {
+          "ap": 0.46169623882264277,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.20245398773006135,
+          "ece": 0.27416177574053047
+        },
+        "chair": {
+          "ap": 0.34081707066287953,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.019801980198019802,
+          "ece": 0.01840666965029223
+        }
+      }
+    },
+    "RQ4_gate_with_mean_CCA": {
+      "mAP50": 0.5662972838343614,
+      "macro_recall_at_80_precision": 0.40328853442854556,
+      "per_class": {
+        "person": {
+          "ap": 0.7931713874806169,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7716378162450066,
+          "ece": 0.08020566844419644
+        },
+        "bicycle": {
+          "ap": 0.8439932622943589,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.805,
+          "ece": 0.039029865962806165
+        },
+        "car": {
+          "ap": 0.3654093683820134,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.014269929877909926
+        },
+        "dog": {
+          "ap": 0.702950628185053,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.4840182648401826,
+          "ece": 0.083780946745745
+        },
+        "horse": {
+          "ap": 0.9489324038255315,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9433962264150944,
+          "ece": 0.05008937161959533
+        },
+        "bottle": {
+          "ap": 0.07340791102179445,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.013141258545095569
+        },
+        "couch": {
+          "ap": 0.46169623882264277,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.20245398773006135,
+          "ece": 0.27416177574053047
+        },
+        "chair": {
+          "ap": 0.34081707066287953,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.019801980198019802,
+          "ece": 0.01840666965029223
+        }
+      }
+    },
+    "RQ4_candidate_oracle": {
+      "mAP50": 0.5975906268172224,
+      "macro_recall_at_80_precision": 0.4413087273723606,
+      "per_class": {
+        "person": {
+          "ap": 0.8240127674373197,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.8055925432756325,
+          "ece": 0.07126737290258736
+        },
+        "bicycle": {
+          "ap": 0.8595544301743608,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.825,
+          "ece": 0.037546246529363794
+        },
+        "car": {
+          "ap": 0.41014136004824625,
+          "n_gt": 128,
+          "n_pred": 2921,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.013372737740318583
+        },
+        "dog": {
+          "ap": 0.7536777866688557,
+          "n_gt": 219,
+          "n_pred": 854,
+          "recall_at_80_precision": 0.6438356164383562,
+          "ece": 0.0734919661213368
+        },
+        "horse": {
+          "ap": 0.9571766373288585,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9559748427672956,
+          "ece": 0.044724750539347706
+        },
+        "bottle": {
+          "ap": 0.09582411412471939,
+          "n_gt": 34,
+          "n_pred": 1182,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.010051063441719216
+        },
+        "couch": {
+          "ap": 0.48807575931545993,
+          "n_gt": 163,
+          "n_pred": 810,
+          "recall_at_80_precision": 0.22085889570552147,
+          "ece": 0.25834598805288084
+        },
+        "chair": {
+          "ap": 0.3922621594399585,
+          "n_gt": 101,
+          "n_pred": 2555,
+          "recall_at_80_precision": 0.07920792079207921,
+          "ece": 0.017289311704745736
+        }
+      }
+    },
+    "B1_soft_nms": {
+      "mAP50": 0.6249659958038651,
+      "macro_recall_at_80_precision": 0.48203955493025163,
+      "per_class": {
+        "person": {
+          "ap": 0.7900548466450201,
+          "n_gt": 1502,
+          "n_pred": 11979,
+          "recall_at_80_precision": 0.7696404793608522,
+          "ece": 0.1143709669271829
+        },
+        "bicycle": {
+          "ap": 0.8633120984003161,
+          "n_gt": 200,
+          "n_pred": 1834,
+          "recall_at_80_precision": 0.84,
+          "ece": 0.08282338806214139
+        },
+        "car": {
+          "ap": 0.41155374537757433,
+          "n_gt": 128,
+          "n_pred": 3914,
+          "recall_at_80_precision": 0.0078125,
+          "ece": 0.1559582556422341
+        },
+        "dog": {
+          "ap": 0.7404883650793948,
+          "n_gt": 219,
+          "n_pred": 1468,
+          "recall_at_80_precision": 0.7214611872146118,
+          "ece": 0.08412326586977334
+        },
+        "horse": {
+          "ap": 0.9492433189375022,
+          "n_gt": 636,
+          "n_pred": 4110,
+          "recall_at_80_precision": 0.9481132075471698,
+          "ece": 0.0816571727082979
+        },
+        "bottle": {
+          "ap": 0.10575493970276782,
+          "n_gt": 34,
+          "n_pred": 1366,
+          "recall_at_80_precision": 0.029411764705882353,
+          "ece": 0.09133700283991783
+        },
+        "couch": {
+          "ap": 0.7070189654580668,
+          "n_gt": 163,
+          "n_pred": 1015,
+          "recall_at_80_precision": 0.5398773006134969,
+          "ece": 0.019660733610259877
+        },
+        "chair": {
+          "ap": 0.43230168683027903,
+          "n_gt": 101,
+          "n_pred": 3147,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.09248578800275153
+        }
+      }
+    }
+  },
+  "phrases": {
+    "DINO_outer_token": {
+      "mAP50": 0.11090838875547165,
+      "macro_recall_at_80_precision": 0.0,
+      "per_class": {
+        "person_riding_horse": {
+          "ap": 0.18880460426625428,
+          "n_gt": 418,
+          "n_pred": 21035,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.12004289762857465
+        },
+        "person_riding_bicycle": {
+          "ap": 0.03301217324468903,
+          "n_gt": 101,
+          "n_pred": 20161,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.13490539916252536
+        }
+      }
+    },
+    "DINO_riding_token": {
+      "mAP50": 0.08675073448753845,
+      "macro_recall_at_80_precision": 0.0,
+      "per_class": {
+        "person_riding_horse": {
+          "ap": 0.1311348000448189,
+          "n_gt": 418,
+          "n_pred": 21072,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.017935926217994447
+        },
+        "person_riding_bicycle": {
+          "ap": 0.04236666893025799,
+          "n_gt": 101,
+          "n_pred": 20166,
+          "recall_at_80_precision": 0.0,
+          "ece": 0.05934130117056514
+        }
+      }
+    },
+    "B3_objects_then_relation": {
+      "mAP50": 0.7237560917642425,
+      "macro_recall_at_80_precision": 0.4427495381117059,
+      "per_class": {
+        "person_riding_horse": {
+          "ap": 0.835489043982367,
+          "n_gt": 418,
+          "n_pred": 1383,
+          "recall_at_80_precision": 0.8755980861244019,
+          "ece": 0.05017794155513707
+        },
+        "person_riding_bicycle": {
+          "ap": 0.6120231395461181,
+          "n_gt": 101,
+          "n_pred": 896,
+          "recall_at_80_precision": 0.009900990099009901,
+          "ece": 0.054793068786127316
+        }
+      }
+    },
+    "B6_objects_to_phrase": {
+      "mAP50": 0.6384263848708636,
+      "macro_recall_at_80_precision": 0.3438580700175281,
+      "per_class": {
+        "person_riding_horse": {
+          "ap": 0.6918062396781945,
+          "n_gt": 418,
+          "n_pred": 21035,
+          "recall_at_80_precision": 0.44019138755980863,
+          "ece": 0.018503707552152582
+        },
+        "person_riding_bicycle": {
+          "ap": 0.5850465300635326,
+          "n_gt": 101,
+          "n_pred": 20161,
+          "recall_at_80_precision": 0.24752475247524752,
+          "ece": 0.0034834397549889638
+        }
+      }
+    }
+  },
+  "phrase_controls": {
+    "person_riding_horse": {
+      "riding": {
+        "n_images": 263,
+        "median_top_score": 0.5066443085670471,
+        "top_text_contains_riding": 0,
+        "top_covers_both": 74
+      },
+      "next_to_no_riding": {
+        "n_images": 26,
+        "median_top_score": 0.5204634964466095,
+        "top_text_contains_riding": 0,
+        "top_covers_both": 6
+      }
+    },
+    "person_riding_bicycle": {
+      "riding": {
+        "n_images": 66,
+        "median_top_score": 0.3906862586736679,
+        "top_text_contains_riding": 15,
+        "top_covers_both": 21
+      },
+      "next_to_no_riding": {
+        "n_images": 36,
+        "median_top_score": 0.4229881167411804,
+        "top_text_contains_riding": 7,
+        "top_covers_both": 9
+      }
+    }
+  },
+  "cca": {
+    "fit": {
+      "n_images": 72,
+      "n_probes": 142,
+      "local_blur": {
+        "n": 142,
+        "median_drop_pp": -0.001329183578491211
+      },
+      "local_mean": {
+        "n": 142,
+        "median_drop_pp": 0.012955069541931152
+      },
+      "partner_removed": {
+        "n": 57,
+        "median_drop_pp": 0.1050710678100586
+      },
+      "background_control": {
+        "n": 19,
+        "median_drop_pp": 0.004327297210693359
+      },
+      "matched_partner_minus_background": {
+        "n": 19,
+        "median_pp": 0.23040771484375
+      }
+    },
+    "val": {
+      "n_images": 28,
+      "n_probes": 56,
+      "local_blur": {
+        "n": 56,
+        "median_drop_pp": -0.003758072853088379
+      },
+      "local_mean": {
+        "n": 56,
+        "median_drop_pp": 0.0190049409866333
+      },
+      "partner_removed": {
+        "n": 23,
+        "median_drop_pp": 0.04630684852600098
+      },
+      "background_control": {
+        "n": 3,
+        "median_drop_pp": 0.004798173904418945
+      },
+      "matched_partner_minus_background": {
+        "n": 3,
+        "median_pp": 0.42438507080078125
+      }
+    },
+    "test": {
+      "n_images": 110,
+      "n_probes": 219,
+      "local_blur": {
+        "n": 219,
+        "median_drop_pp": 0.0014901161193847656
+      },
+      "local_mean": {
+        "n": 219,
+        "median_drop_pp": 0.011038780212402344
+      },
+      "partner_removed": {
+        "n": 89,
+        "median_drop_pp": 0.03082752227783203
+      },
+      "background_control": {
+        "n": 29,
+        "median_drop_pp": 0.0029206275939941406
+      },
+      "matched_partner_minus_background": {
+        "n": 29,
+        "median_pp": 0.03545880317687988
+      }
+    }
+  },
+  "context_error_flips_B4_to_B6": {
+    "n_images": 1544,
+    "added_fp": 125,
+    "removed_fp": 98,
+    "recovered_gt": 41,
+    "lost_gt": 35,
+    "fp_none": 474,
+    "fp_context": 501,
+    "fn_none": 421,
+    "fn_context": 415,
+    "net_fp_95ci_per_100_images": [
+      -0.2590673575129534,
+      3.628562176165794
+    ],
+    "net_fn_95ci_per_100_images": [
+      -1.6191709844559583,
+      0.9067357512953367
+    ]
+  },
+  "gate_error_flips_B6_to_gate": {
+    "n_images": 1544,
+    "added_fp": 28,
+    "removed_fp": 56,
+    "recovered_gt": 14,
+    "lost_gt": 7,
+    "fp_none": 501,
+    "fp_context": 473,
+    "fn_none": 415,
+    "fn_context": 408,
+    "net_fp_95ci_per_100_images": [
+      -2.9145077720207255,
+      -0.6476683937823834
+    ],
+    "net_fn_95ci_per_100_images": [
+      -1.2305699481865284,
+      0.19430051813471502
+    ]
+  },
+  "gt_recall_strata_at_0.5": {
+    "B0_nms": {
+      "congruence/next_to_hard_negative": {
+        "n_gt": 211,
+        "recovered": 176,
+        "recall": 0.8341232227488151
+      },
+      "congruence/other": {
+        "n_gt": 982,
+        "recovered": 821,
+        "recall": 0.8360488798370672
+      },
+      "congruence/riding_positive": {
+        "n_gt": 1145,
+        "recovered": 1047,
+        "recall": 0.914410480349345
+      },
+      "crowding/crowded": {
+        "n_gt": 1424,
+        "recovered": 1171,
+        "recall": 0.8223314606741573
+      },
+      "crowding/uncrowded": {
+        "n_gt": 914,
+        "recovered": 873,
+        "recall": 0.9551422319474836
+      },
+      "local_roi_score/at_least_0.5": {
+        "n_gt": 117,
+        "recovered": 113,
+        "recall": 0.9658119658119658
+      },
+      "local_roi_score/below_0.5": {
+        "n_gt": 4,
+        "recovered": 1,
+        "recall": 0.25
+      },
+      "occlusion/None": {
+        "n_gt": 2338,
+        "recovered": 2044,
+        "recall": 0.874251497005988
+      },
+      "size/large": {
+        "n_gt": 955,
+        "recovered": 916,
+        "recall": 0.9591623036649215
+      },
+      "size/medium": {
+        "n_gt": 1074,
+        "recovered": 939,
+        "recall": 0.8743016759776536
+      },
+      "size/small": {
+        "n_gt": 309,
+        "recovered": 189,
+        "recall": 0.6116504854368932
+      },
+      "truncation/True": {
+        "n_gt": 2338,
+        "recovered": 2044,
+        "recall": 0.874251497005988
+      }
+    },
+    "B4_scene": {
+      "congruence/next_to_hard_negative": {
+        "n_gt": 211,
+        "recovered": 162,
+        "recall": 0.7677725118483413
+      },
+      "congruence/other": {
+        "n_gt": 982,
+        "recovered": 750,
+        "recall": 0.7637474541751528
+      },
+      "congruence/riding_positive": {
+        "n_gt": 1145,
+        "recovered": 1005,
+        "recall": 0.8777292576419214
+      },
+      "crowding/crowded": {
+        "n_gt": 1424,
+        "recovered": 1076,
+        "recall": 0.7556179775280899
+      },
+      "crowding/uncrowded": {
+        "n_gt": 914,
+        "recovered": 841,
+        "recall": 0.9201312910284464
+      },
+      "local_roi_score/at_least_0.5": {
+        "n_gt": 117,
+        "recovered": 112,
+        "recall": 0.9572649572649573
+      },
+      "local_roi_score/below_0.5": {
+        "n_gt": 4,
+        "recovered": 1,
+        "recall": 0.25
+      },
+      "occlusion/None": {
+        "n_gt": 2338,
+        "recovered": 1917,
+        "recall": 0.8199315654405475
+      },
+      "size/large": {
+        "n_gt": 955,
+        "recovered": 887,
+        "recall": 0.9287958115183246
+      },
+      "size/medium": {
+        "n_gt": 1074,
+        "recovered": 884,
+        "recall": 0.8230912476722533
+      },
+      "size/small": {
+        "n_gt": 309,
+        "recovered": 146,
+        "recall": 0.47249190938511326
+      },
+      "truncation/True": {
+        "n_gt": 2338,
+        "recovered": 1917,
+        "recall": 0.8199315654405475
+      }
+    },
+    "B6_B7_always": {
+      "congruence/next_to_hard_negative": {
+        "n_gt": 211,
+        "recovered": 160,
+        "recall": 0.7582938388625592
+      },
+      "congruence/other": {
+        "n_gt": 982,
+        "recovered": 757,
+        "recall": 0.7708757637474541
+      },
+      "congruence/riding_positive": {
+        "n_gt": 1145,
+        "recovered": 1006,
+        "recall": 0.8786026200873363
+      },
+      "crowding/crowded": {
+        "n_gt": 1424,
+        "recovered": 1068,
+        "recall": 0.75
+      },
+      "crowding/uncrowded": {
+        "n_gt": 914,
+        "recovered": 855,
+        "recall": 0.9354485776805251
+      },
+      "local_roi_score/at_least_0.5": {
+        "n_gt": 117,
+        "recovered": 112,
+        "recall": 0.9572649572649573
+      },
+      "local_roi_score/below_0.5": {
+        "n_gt": 4,
+        "recovered": 1,
+        "recall": 0.25
+      },
+      "occlusion/None": {
+        "n_gt": 2338,
+        "recovered": 1923,
+        "recall": 0.8224978614200171
+      },
+      "size/large": {
+        "n_gt": 955,
+        "recovered": 902,
+        "recall": 0.9445026178010472
+      },
+      "size/medium": {
+        "n_gt": 1074,
+        "recovered": 882,
+        "recall": 0.8212290502793296
+      },
+      "size/small": {
+        "n_gt": 309,
+        "recovered": 139,
+        "recall": 0.44983818770226536
+      },
+      "truncation/True": {
+        "n_gt": 2338,
+        "recovered": 1923,
+        "recall": 0.8224978614200171
+      }
+    },
+    "RQ4_gate_with_CCA": {
+      "congruence/next_to_hard_negative": {
+        "n_gt": 211,
+        "recovered": 164,
+        "recall": 0.7772511848341233
+      },
+      "congruence/other": {
+        "n_gt": 982,
+        "recovered": 757,
+        "recall": 0.7708757637474541
+      },
+      "congruence/riding_positive": {
+        "n_gt": 1145,
+        "recovered": 1009,
+        "recall": 0.8812227074235808
+      },
+      "crowding/crowded": {
+        "n_gt": 1424,
+        "recovered": 1075,
+        "recall": 0.7549157303370787
+      },
+      "crowding/uncrowded": {
+        "n_gt": 914,
+        "recovered": 855,
+        "recall": 0.9354485776805251
+      },
+      "local_roi_score/at_least_0.5": {
+        "n_gt": 117,
+        "recovered": 112,
+        "recall": 0.9572649572649573
+      },
+      "local_roi_score/below_0.5": {
+        "n_gt": 4,
+        "recovered": 1,
+        "recall": 0.25
+      },
+      "occlusion/None": {
+        "n_gt": 2338,
+        "recovered": 1930,
+        "recall": 0.825491873396065
+      },
+      "size/large": {
+        "n_gt": 955,
+        "recovered": 901,
+        "recall": 0.9434554973821989
+      },
+      "size/medium": {
+        "n_gt": 1074,
+        "recovered": 887,
+        "recall": 0.8258845437616388
+      },
+      "size/small": {
+        "n_gt": 309,
+        "recovered": 142,
+        "recall": 0.459546925566343
+      },
+      "truncation/True": {
+        "n_gt": 2338,
+        "recovered": 1930,
+        "recall": 0.825491873396065
+      }
+    }
+  },
+  "gate_cca_subset": {
+    "B4_scene": {
+      "mAP50": 0.9075259523422368,
+      "macro_recall_at_80_precision": 0.9073251028806584,
+      "per_class": {
+        "person": {
+          "ap": 0.8726548666906402,
+          "n_gt": 225,
+          "n_pred": 799,
+          "recall_at_80_precision": 0.8577777777777778,
+          "ece": 0.05819463138393382
+        },
+        "horse": {
+          "ap": 0.9651913229769937,
+          "n_gt": 81,
+          "n_pred": 355,
+          "recall_at_80_precision": 0.9876543209876543,
+          "ece": 0.06192170153330449
+        },
+        "bicycle": {
+          "ap": 0.8847316673590763,
+          "n_gt": 81,
+          "n_pred": 411,
+          "recall_at_80_precision": 0.8765432098765432,
+          "ece": 0.06978874676614753
+        }
+      }
+    },
+    "B6_B7_always": {
+      "mAP50": 0.9128819351544343,
+      "macro_recall_at_80_precision": 0.9069958847736626,
+      "per_class": {
+        "person": {
+          "ap": 0.8725775923842136,
+          "n_gt": 225,
+          "n_pred": 799,
+          "recall_at_80_precision": 0.8444444444444444,
+          "ece": 0.044519464160604316
+        },
+        "horse": {
+          "ap": 0.9776540332572207,
+          "n_gt": 81,
+          "n_pred": 355,
+          "recall_at_80_precision": 1.0,
+          "ece": 0.053792410754585324
+        },
+        "bicycle": {
+          "ap": 0.8884141798218684,
+          "n_gt": 81,
+          "n_pred": 411,
+          "recall_at_80_precision": 0.8765432098765432,
+          "ece": 0.05940952718351732
+        }
+      }
+    },
+    "RQ4_gate_without_CCA": {
+      "mAP50": 0.9126505161990504,
+      "macro_recall_at_80_precision": 0.9114403292181069,
+      "per_class": {
+        "person": {
+          "ap": 0.8745378740787004,
+          "n_gt": 225,
+          "n_pred": 799,
+          "recall_at_80_precision": 0.8577777777777778,
+          "ece": 0.04823779456973655
+        },
+        "horse": {
+          "ap": 0.9753747803636136,
+          "n_gt": 81,
+          "n_pred": 355,
+          "recall_at_80_precision": 1.0,
+          "ece": 0.05542950660494076
+        },
+        "bicycle": {
+          "ap": 0.888038894154837,
+          "n_gt": 81,
+          "n_pred": 411,
+          "recall_at_80_precision": 0.8765432098765432,
+          "ece": 0.06167888878528026
+        }
+      }
+    },
+    "RQ4_gate_with_CCA": {
+      "mAP50": 0.9129589983230267,
+      "macro_recall_at_80_precision": 0.9114403292181069,
+      "per_class": {
+        "person": {
+          "ap": 0.8744922856543352,
+          "n_gt": 225,
+          "n_pred": 799,
+          "recall_at_80_precision": 0.8577777777777778,
+          "ece": 0.047775448772949196
+        },
+        "horse": {
+          "ap": 0.9759362043618599,
+          "n_gt": 81,
+          "n_pred": 355,
+          "recall_at_80_precision": 1.0,
+          "ece": 0.0547438836584514
+        },
+        "bicycle": {
+          "ap": 0.8884485049528851,
+          "n_gt": 81,
+          "n_pred": 411,
+          "recall_at_80_precision": 0.8765432098765432,
+          "ece": 0.06169524524896037
+        }
+      }
+    },
+    "RQ4_gate_with_mean_CCA": {
+      "mAP50": 0.9127812832958758,
+      "macro_recall_at_80_precision": 0.9114403292181069,
+      "per_class": {
+        "person": {
+          "ap": 0.8743135359336895,
+          "n_gt": 225,
+          "n_pred": 799,
+          "recall_at_80_precision": 0.8577777777777778,
+          "ece": 0.0478023932430965
+        },
+        "horse": {
+          "ap": 0.9757400446733071,
+          "n_gt": 81,
+          "n_pred": 355,
+          "recall_at_80_precision": 1.0,
+          "ece": 0.054806753964230535
+        },
+        "bicycle": {
+          "ap": 0.8882902692806307,
+          "n_gt": 81,
+          "n_pred": 411,
+          "recall_at_80_precision": 0.8765432098765432,
+          "ece": 0.061743755612872216
+        }
+      }
+    }
+  },
+  "alternative_source_object_composition": {
+    "B6_B7_always": {
+      "mAP50": 0.8461687093761389,
+      "macro_recall_at_80_precision": 0.8086365768074434,
+      "per_class": {
+        "person": {
+          "ap": 0.7994645292138318,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.751664447403462,
+          "ece": 0.08471814105182666
+        },
+        "horse": {
+          "ap": 0.9253690231904289,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9292452830188679,
+          "ece": 0.05880684098393662
+        },
+        "bicycle": {
+          "ap": 0.8136725757241557,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.745,
+          "ece": 0.01866630644932065
+        }
+      }
+    },
+    "RQ4_gate_without_CCA": {
+      "mAP50": 0.8508679505873961,
+      "macro_recall_at_80_precision": 0.8133443598612052,
+      "per_class": {
+        "person": {
+          "ap": 0.8022133282593938,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7676431424766977,
+          "ece": 0.08523675155555327
+        },
+        "horse": {
+          "ap": 0.930516476366764,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9323899371069182,
+          "ece": 0.0603482572065369
+        },
+        "bicycle": {
+          "ap": 0.8198740471360302,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.74,
+          "ece": 0.024418506101803066
+        }
+      }
+    },
+    "RQ4_gate_with_CCA": {
+      "mAP50": 0.850819912027558,
+      "macro_recall_at_80_precision": 0.8133443598612052,
+      "per_class": {
+        "person": {
+          "ap": 0.8020652086160456,
+          "n_gt": 1502,
+          "n_pred": 7683,
+          "recall_at_80_precision": 0.7676431424766977,
+          "ece": 0.08519794556175375
+        },
+        "horse": {
+          "ap": 0.9304986747431437,
+          "n_gt": 636,
+          "n_pred": 2512,
+          "recall_at_80_precision": 0.9323899371069182,
+          "ece": 0.06037257935518865
+        },
+        "bicycle": {
+          "ap": 0.8198958527234851,
+          "n_gt": 200,
+          "n_pred": 1359,
+          "recall_at_80_precision": 0.74,
+          "ece": 0.02444879519904521
+        }
+      }
+    }
+  }
+}

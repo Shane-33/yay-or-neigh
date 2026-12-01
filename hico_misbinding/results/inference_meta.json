@@ -1,0 +1,22 @@
+{
+  "checkpoint_sha256": "e2a56a094c1f00bb73d8607aa7ccdcc37147e7d484511145c60a47f027f98054",
+  "manifest_sha256": "896c36a0d10df94b0abc28d505993a764cbe8d456d04cb24fee5e8b9a3c02d14",
+  "source_revision": "35dd43aaf23247e631f9300b46df3bb7d163dc02",
+  "torch": "2.8.0",
+  "torchvision": "0.23.0",
+  "device": "cpu",
+  "candidate_columns": [
+    "id",
+    "box",
+    "label",
+    "score",
+    "pvic_region"
+  ],
+  "relation_columns": [
+    "human_id",
+    "object_id",
+    "verb_id",
+    "pvic_score",
+    "verb_probability"
+  ]
+}

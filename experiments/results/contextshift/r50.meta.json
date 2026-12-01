@@ -1,0 +1,8 @@
+{
+  "detector": "r50",
+  "manifest_sha256": "85d6b8de1956d197985a3fed8ac1b13a63d8a1756a193aed3f5cd062a57209bb",
+  "short_edge": 400,
+  "torch": "2.8.0",
+  "torchvision": "0.23.0",
+  "max_edge": 704
+}

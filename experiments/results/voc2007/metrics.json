@@ -1,0 +1,118 @@
+{
+  "dataset": "PASCAL VOC 2007",
+  "n_images": 4952,
+  "excluded_exact_uiuc_overlap": 0,
+  "object_metrics": {
+    "B0_nms": {
+      "mAP50": 0.7526638948395723,
+      "macro_recall_at_80_precision": 0.6718981687516064,
+      "per_class": {
+        "person": {
+          "ap": 0.7975914136187549,
+          "n_gt": 4528,
+          "n_pred": 28922,
+          "recall_at_80_precision": 0.7579505300353356,
+          "ece": 0.06694172385461891
+        },
+        "bicycle": {
+          "ap": 0.8333853924371032,
+          "n_gt": 337,
+          "n_pred": 1923,
+          "recall_at_80_precision": 0.7655786350148368,
+          "ece": 0.03332838926171797
+        },
+        "car": {
+          "ap": 0.7926698827851107,
+          "n_gt": 1201,
+          "n_pred": 10122,
+          "recall_at_80_precision": 0.7352206494587843,
+          "ece": 0.04027256921520378
+        },
+        "dog": {
+          "ap": 0.8629047359760428,
+          "n_gt": 489,
+          "n_pred": 2104,
+          "recall_at_80_precision": 0.8159509202453987,
+          "ece": 0.04855690449308038
+        },
+        "horse": {
+          "ap": 0.898938717381751,
+          "n_gt": 348,
+          "n_pred": 1621,
+          "recall_at_80_precision": 0.8735632183908046,
+          "ece": 0.0599030246354874
+        },
+        "bottle": {
+          "ap": 0.45787092871006235,
+          "n_gt": 469,
+          "n_pred": 5588,
+          "recall_at_80_precision": 0.35181236673773986,
+          "ece": 0.0415936521630809
+        },
+        "couch": {
+          "ap": 0.7788667742759253,
+          "n_gt": 239,
+          "n_pred": 3322,
+          "recall_at_80_precision": 0.6610878661087866,
+          "ece": 0.09625405427107722
+        },
+        "chair": {
+          "ap": 0.5990833135318275,
+          "n_gt": 756,
+          "n_pred": 9640,
+          "recall_at_80_precision": 0.414021164021164,
+          "ece": 0.06360360449585771
+        }
+      }
+    }
+  },
+  "gt_recall_strata_at_0.5": {
+    "B0_nms": {
+      "congruence/other": {
+        "n_gt": 5213,
+        "recovered": 4037,
+        "recall": 0.7744101285248417
+      },
+      "crowding/crowded": {
+        "n_gt": 3062,
+        "recovered": 2222,
+        "recall": 0.7256694970607446
+      },
+      "crowding/uncrowded": {
+        "n_gt": 2151,
+        "recovered": 1815,
+        "recall": 0.8437935843793585
+      },
+      "occlusion/None": {
+        "n_gt": 5213,
+        "recovered": 4037,
+        "recall": 0.7744101285248417
+      },
+      "size/large": {
+        "n_gt": 2095,
+        "recovered": 1952,
+        "recall": 0.9317422434367542
+      },
+      "size/medium": {
+        "n_gt": 2085,
+        "recovered": 1731,
+        "recall": 0.8302158273381295
+      },
+      "size/small": {
+        "n_gt": 1033,
+        "recovered": 354,
+        "recall": 0.3426911907066796
+      },
+      "truncation/False": {
+        "n_gt": 2145,
+        "recovered": 1744,
+        "recall": 0.813053613053613
+      },
+      "truncation/True": {
+        "n_gt": 3068,
+        "recovered": 2293,
+        "recall": 0.7473924380704041
+      }
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "n_images": 120,
+  "conditions": {
+    "original": {
+      "n": 60,
+      "recovered": 7,
+      "recall_at_0.5": 0.11666666666666667,
+      "per_class": {
+        "apple": {
+          "n": 5,
+          "recovered": 0
+        },
+        "book": {
+          "n": 5,
+          "recovered": 1
+        },
+        "bowl": {
+          "n": 5,
+          "recovered": 2
+        },
+        "cake": {
+          "n": 5,
+          "recovered": 0
+        },
+        "cell phone": {
+          "n": 5,
+          "recovered": 0
+        },
+        "cup": {
+          "n": 5,
+          "recovered": 2
+        },
+        "keyboard": {
+          "n": 5,
+          "recovered": 0
+        },
+        "knife": {
+          "n": 5,
+          "recovered": 0
+        },
+        "microwave": {
+          "n": 3,
+          "recovered": 1
+        },
+        "mouse": {
+          "n": 5,
+          "recovered": 0
+        },
+        "remote": {
+          "n": 2,
+          "recovered": 0
+        },
+        "toothbrush": {
+          "n": 5,
+          "recovered": 1
+        },
+        "wine glass": {
+          "n": 5,
+          "recovered": 0
+        }
+      }
+    },
+    "altered": {
+      "n": 60,
+      "recovered": 3,
+      "recall_at_0.5": 0.05,
+      "per_class": {
+        "apple": {
+          "n": 5,
+          "recovered": 0
+        },
+        "book": {
+          "n": 5,
+          "recovered": 0
+        },
+        "bowl": {
+          "n": 5,
+          "recovered": 1
+        },
+        "cake": {
+          "n": 5,
+          "recovered": 0
+        },
+        "cell phone": {
+          "n": 5,
+          "recovered": 0
+        },
+        "cup": {
+          "n": 5,
+          "recovered": 1
+        },
+        "keyboard": {
+          "n": 5,
+          "recovered": 0
+        },
+        "knife": {
+          "n": 5,
+          "recovered": 0
+        },
+        "microwave": {
+          "n": 3,
+          "recovered": 0
+        },
+        "mouse": {
+          "n": 5,
+          "recovered": 1
+        },
+        "remote": {
+          "n": 2,
+          "recovered": 0
+        },
+        "toothbrush": {
+          "n": 5,
+          "recovered": 0
+        },
+        "wine glass": {
+          "n": 5,
+          "recovered": 0
+        }
+      }
+    }
+  },
+  "scope": "category-balanced unpaired sample, one view per source scene within condition"
+}

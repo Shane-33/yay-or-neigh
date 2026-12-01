@@ -1,0 +1,50 @@
+{
+  "n_images": 96,
+  "counts": {
+    "no_riding_role": 36,
+    "ride_positive": 60
+  },
+  "riding_union_AP": {
+    "PViC_pair_to_union": {
+      "mAP50": 0.7422931527821073,
+      "macro_recall_at_80_precision": 0.5136363636363637,
+      "per_class": {
+        "person_riding_horse": {
+          "ap": 0.8543957366138798,
+          "n_gt": 60,
+          "n_pred": 171,
+          "recall_at_80_precision": 0.8,
+          "ece": 0.057953014068457986
+        },
+        "person_riding_bicycle": {
+          "ap": 0.6301905689503349,
+          "n_gt": 44,
+          "n_pred": 141,
+          "recall_at_80_precision": 0.22727272727272727,
+          "ece": 0.15959343210800636
+        }
+      }
+    },
+    "DETR_boxes_then_UIUC_geometry": {
+      "mAP50": 0.66217512604441,
+      "macro_recall_at_80_precision": 0.378030303030303,
+      "per_class": {
+        "person_riding_horse": {
+          "ap": 0.8514732592714083,
+          "n_gt": 60,
+          "n_pred": 161,
+          "recall_at_80_precision": 0.7333333333333333,
+          "ece": 0.07436271285843775
+        },
+        "person_riding_bicycle": {
+          "ap": 0.4728769928174116,
+          "n_gt": 44,
+          "n_pred": 309,
+          "recall_at_80_precision": 0.022727272727272728,
+          "ece": 0.09916665068643316
+        }
+      }
+    }
+  },
+  "scope": "HICO-trained zero-finetuning transfer, aligned union-box AP only"
+}

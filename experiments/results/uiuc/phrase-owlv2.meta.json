@@ -1,0 +1,12 @@
+{
+  "detector": "owlv2",
+  "model": "google/owlv2-base-patch16-ensemble",
+  "queries": [
+    "a photo of a person riding horse",
+    "a photo of a person riding bicycle"
+  ],
+  "threshold": 0.01,
+  "top_per_phrase": 40,
+  "manifest_sha256": "cd9d379f482d82a332f952c14f2a9fbf3002d12f7e899ff25dc1de799f2f0849",
+  "torch": "2.8.0"
+}

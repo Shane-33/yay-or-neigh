@@ -1,0 +1,11 @@
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.1
+Pillow==11.3.0
+scipy==1.16.2
+pyarrow==21.0.0
+tidecv==1.0.1
+matplotlib==3.11.2
+pycocotools==2.0.11
+numpy>=2.0
+requests>=2.30

@@ -1,0 +1,15 @@
+{
+  "algorithm": "SHA-256 and 256-bit dHash, then aspect ratio and thumbnail RGB difference checks",
+  "VOC2007_trainval": {
+    "uiuc_images": 2978,
+    "other_images": 5011,
+    "exact_matches": [],
+    "conservative_near_duplicate_matches": []
+  },
+  "VOC2007_test": {
+    "uiuc_images": 2978,
+    "other_images": 4952,
+    "exact_matches": [],
+    "conservative_near_duplicate_matches": []
+  }
+}

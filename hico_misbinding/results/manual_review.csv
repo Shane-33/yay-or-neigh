@@ -1,0 +1,8 @@
+image_id,error_type,change,comparison,instance_id,object_class,visual_judgment,note
+HICO_test2015_00000348,fp,new,wrong_vs_both,10,person,likely_unannotated_instance,"A distinct partly occluded person in white shorts is visible directly behind the annotated foreground player. The box also overlaps the foreground leg."
+HICO_test2015_00002616,fp,new,wrong_vs_both,80,bench,ambiguous,"The crop contains a weathered structure at the right edge. It may be a portion of a second bench."
+HICO_test2015_00002973,fp,new,wrong_vs_both,34,person,likely_unannotated_instance,"A red-shirted person's arm and torso are partially visible behind the fence at the right image edge."
+HICO_test2015_00006404,fp,new,wrong_vs_both,55,person,duplicate_or_partial_localization,"The wrong boost promotes a partial box for the child who is already matched by candidate 45. The new box omits much of the head and has IoU 0.445 with the child's HICO annotation."
+HICO_test2015_00009351,fp,new,wrong_vs_both,3,backpack,ambiguous,"The box is only about 13 by 14 pixels and falls at a distant person. The visible pixels are insufficient to verify a backpack."
+HICO_test2015_00009351,fn,new,wrong_vs_correct,5,backpack,annotation_level_miss,"Correct assignment rescues the foreground backpack annotation using candidate 55. Wrong assignment moves the message to the distant candidate and the foreground match drops below threshold. The annotated backpack box extends across much of the foreground person."
+HICO_test2015_00009649,fn,removed,wrong_vs_none,1,surfboard,shared_endpoint_rescued,"Both correct and wrong arms retain the same surfboard endpoint, which crosses the threshold in both arms."

@@ -1,0 +1,7 @@
+{
+  "detector": "hf",
+  "model": "ustc-community/dfine-xlarge-coco",
+  "threshold": 0.01,
+  "manifest_sha256": "cd9d379f482d82a332f952c14f2a9fbf3002d12f7e899ff25dc1de799f2f0849",
+  "torch": "2.8.0"
+}

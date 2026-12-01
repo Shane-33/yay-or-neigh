@@ -1,0 +1,5 @@
+torch==2.8.0
+torchvision==0.23.0
+Pillow==11.3.0
+scipy==1.16.2
+pyarrow==21.0.0

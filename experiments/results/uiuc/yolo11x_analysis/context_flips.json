@@ -1,0 +1,1188 @@
+{
+  "detector": "yolo11x",
+  "threshold": 0.5,
+  "n_test_images": 1544,
+  "reproduction_check": {
+    "B0_nms": {
+      "reproduced_mAP50": 0.8855949261768923,
+      "saved_mAP50": 0.8855949261768923,
+      "matches": true
+    },
+    "B0_calibrated": {
+      "reproduced_mAP50": 0.8855949261768923,
+      "saved_mAP50": 0.8855949261768923,
+      "matches": true
+    },
+    "B4_scene": {
+      "reproduced_mAP50": 0.8882050530948531,
+      "saved_mAP50": 0.8882050530948531,
+      "matches": true
+    },
+    "B6_B7_always": {
+      "reproduced_mAP50": 0.892966182311364,
+      "saved_mAP50": 0.892966182311364,
+      "matches": true
+    },
+    "RQ4_gate_without_CCA": {
+      "reproduced_mAP50": 0.8940642754238111,
+      "saved_mAP50": 0.8940642754238111,
+      "matches": true
+    }
+  },
+  "comparisons": {
+    "B0_calibrated_to_B4_scene": {
+      "meaning": "scene context only",
+      "overall": {
+        "removed_fp": 101,
+        "recovered_gt": 30,
+        "added_fp": 61,
+        "lost_gt": 32,
+        "helped": 131,
+        "hurt": 93,
+        "net_context_benefit": 38,
+        "ncb_95ci": [
+          1.0,
+          80.0
+        ]
+      },
+      "by_stratum": {
+        "class": {
+          "bicycle": {
+            "removed_fp": 3,
+            "recovered_gt": 0,
+            "added_fp": 0,
+            "lost_gt": 2,
+            "helped": 3,
+            "hurt": 2,
+            "net_context_benefit": 1,
+            "ncb_95ci": [
+              -2.0,
+              4.0
+            ]
+          },
+          "horse": {
+            "removed_fp": 2,
+            "recovered_gt": 0,
+            "added_fp": 2,
+            "lost_gt": 2,
+            "helped": 2,
+            "hurt": 4,
+            "net_context_benefit": -2,
+            "ncb_95ci": [
+              -7.0,
+              2.0249999999998636
+            ]
+          },
+          "person": {
+            "removed_fp": 96,
+            "recovered_gt": 30,
+            "added_fp": 59,
+            "lost_gt": 28,
+            "helped": 126,
+            "hurt": 87,
+            "net_context_benefit": 39,
+            "ncb_95ci": [
+              2.0,
+              81.0
+            ]
+          }
+        },
+        "size": {
+          "large": {
+            "removed_fp": 2,
+            "recovered_gt": 1,
+            "added_fp": 0,
+            "lost_gt": 5,
+            "helped": 3,
+            "hurt": 5,
+            "net_context_benefit": -2,
+            "ncb_95ci": [
+              -8.0,
+              4.0
+            ]
+          },
+          "medium": {
+            "removed_fp": 19,
+            "recovered_gt": 23,
+            "added_fp": 8,
+            "lost_gt": 8,
+            "helped": 42,
+            "hurt": 16,
+            "net_context_benefit": 26,
+            "ncb_95ci": [
+              10.0,
+              43.0
+            ]
+          },
+          "small": {
+            "removed_fp": 80,
+            "recovered_gt": 6,
+            "added_fp": 53,
+            "lost_gt": 19,
+            "helped": 86,
+            "hurt": 72,
+            "net_context_benefit": 14,
+            "ncb_95ci": [
+              -19.0,
+              53.0
+            ]
+          }
+        },
+        "crowding": {
+          "crowded": {
+            "removed_fp": 35,
+            "recovered_gt": 28,
+            "added_fp": 42,
+            "lost_gt": 28,
+            "helped": 63,
+            "hurt": 70,
+            "net_context_benefit": -7,
+            "ncb_95ci": [
+              -32.0,
+              17.0
+            ]
+          },
+          "uncrowded": {
+            "removed_fp": 66,
+            "recovered_gt": 2,
+            "added_fp": 19,
+            "lost_gt": 4,
+            "helped": 68,
+            "hurt": 23,
+            "net_context_benefit": 45,
+            "ncb_95ci": [
+              16.0,
+              79.0
+            ]
+          }
+        },
+        "congruence": {
+          "next_to_hard_negative": {
+            "removed_fp": 8,
+            "recovered_gt": 1,
+            "added_fp": 0,
+            "lost_gt": 2,
+            "helped": 9,
+            "hurt": 2,
+            "net_context_benefit": 7,
+            "ncb_95ci": [
+              0.0,
+              16.0
+            ]
+          },
+          "other": {
+            "removed_fp": 89,
+            "recovered_gt": 12,
+            "added_fp": 24,
+            "lost_gt": 28,
+            "helped": 101,
+            "hurt": 52,
+            "net_context_benefit": 49,
+            "ncb_95ci": [
+              16.0,
+              88.0
+            ]
+          },
+          "riding_positive": {
+            "removed_fp": 4,
+            "recovered_gt": 17,
+            "added_fp": 37,
+            "lost_gt": 2,
+            "helped": 21,
+            "hurt": 39,
+            "net_context_benefit": -18,
+            "ncb_95ci": [
+              -34.0,
+              -2.0
+            ]
+          }
+        },
+        "local_evidence": {
+          "no_probe": {
+            "removed_fp": 101,
+            "recovered_gt": 30,
+            "added_fp": 61,
+            "lost_gt": 32,
+            "helped": 131,
+            "hurt": 93,
+            "net_context_benefit": 38,
+            "ncb_95ci": [
+              1.0,
+              80.0
+            ]
+          }
+        }
+      }
+    },
+    "B0_calibrated_to_B6_B7_always": {
+      "meaning": "scene + relation context, always on",
+      "overall": {
+        "removed_fp": 133,
+        "recovered_gt": 40,
+        "added_fp": 56,
+        "lost_gt": 51,
+        "helped": 173,
+        "hurt": 107,
+        "net_context_benefit": 66,
+        "ncb_95ci": [
+          29.0,
+          104.0
+        ]
+      },
+      "by_stratum": {
+        "class": {
+          "bicycle": {
+            "removed_fp": 12,
+            "recovered_gt": 3,
+            "added_fp": 2,
+            "lost_gt": 4,
+            "helped": 15,
+            "hurt": 6,
+            "net_context_benefit": 9,
+            "ncb_95ci": [
+              -2.0,
+              22.0
+            ]
+          },
+          "horse": {
+            "removed_fp": 24,
+            "recovered_gt": 4,
+            "added_fp": 3,
+            "lost_gt": 9,
+            "helped": 28,
+            "hurt": 12,
+            "net_context_benefit": 16,
+            "ncb_95ci": [
+              3.0,
+              29.024999999999864
+            ]
+          },
+          "person": {
+            "removed_fp": 97,
+            "recovered_gt": 33,
+            "added_fp": 51,
+            "lost_gt": 38,
+            "helped": 130,
+            "hurt": 89,
+            "net_context_benefit": 41,
+            "ncb_95ci": [
+              11.0,
+              73.0
+            ]
+          }
+        },
+        "size": {
+          "large": {
+            "removed_fp": 3,
+            "recovered_gt": 7,
+            "added_fp": 5,
+            "lost_gt": 3,
+            "helped": 10,
+            "hurt": 8,
+            "net_context_benefit": 2,
+            "ncb_95ci": [
+              -7.0,
+              11.0
+            ]
+          },
+          "medium": {
+            "removed_fp": 38,
+            "recovered_gt": 28,
+            "added_fp": 11,
+            "lost_gt": 19,
+            "helped": 66,
+            "hurt": 30,
+            "net_context_benefit": 36,
+            "ncb_95ci": [
+              18.0,
+              54.0
+            ]
+          },
+          "small": {
+            "removed_fp": 92,
+            "recovered_gt": 5,
+            "added_fp": 40,
+            "lost_gt": 29,
+            "helped": 97,
+            "hurt": 69,
+            "net_context_benefit": 28,
+            "ncb_95ci": [
+              -1.0,
+              60.0
+            ]
+          }
+        },
+        "crowding": {
+          "crowded": {
+            "removed_fp": 78,
+            "recovered_gt": 33,
+            "added_fp": 32,
+            "lost_gt": 48,
+            "helped": 111,
+            "hurt": 80,
+            "net_context_benefit": 31,
+            "ncb_95ci": [
+              2.0,
+              62.0
+            ]
+          },
+          "uncrowded": {
+            "removed_fp": 55,
+            "recovered_gt": 7,
+            "added_fp": 24,
+            "lost_gt": 3,
+            "helped": 62,
+            "hurt": 27,
+            "net_context_benefit": 35,
+            "ncb_95ci": [
+              13.0,
+              58.0
+            ]
+          }
+        },
+        "congruence": {
+          "next_to_hard_negative": {
+            "removed_fp": 24,
+            "recovered_gt": 4,
+            "added_fp": 1,
+            "lost_gt": 7,
+            "helped": 28,
+            "hurt": 8,
+            "net_context_benefit": 20,
+            "ncb_95ci": [
+              7.0,
+              38.0
+            ]
+          },
+          "other": {
+            "removed_fp": 76,
+            "recovered_gt": 17,
+            "added_fp": 32,
+            "lost_gt": 34,
+            "helped": 93,
+            "hurt": 66,
+            "net_context_benefit": 27,
+            "ncb_95ci": [
+              -2.0,
+              57.0
+            ]
+          },
+          "riding_positive": {
+            "removed_fp": 33,
+            "recovered_gt": 19,
+            "added_fp": 23,
+            "lost_gt": 10,
+            "helped": 52,
+            "hurt": 33,
+            "net_context_benefit": 19,
+            "ncb_95ci": [
+              0.0,
+              39.0
+            ]
+          }
+        },
+        "local_evidence": {
+          "no_probe": {
+            "removed_fp": 133,
+            "recovered_gt": 40,
+            "added_fp": 56,
+            "lost_gt": 51,
+            "helped": 173,
+            "hurt": 107,
+            "net_context_benefit": 66,
+            "ncb_95ci": [
+              29.0,
+              104.0
+            ]
+          }
+        }
+      }
+    },
+    "B4_scene_to_B6_B7_always": {
+      "meaning": "relation message only (scene context held fixed)",
+      "overall": {
+        "removed_fp": 104,
+        "recovered_gt": 28,
+        "added_fp": 67,
+        "lost_gt": 37,
+        "helped": 132,
+        "hurt": 104,
+        "net_context_benefit": 28,
+        "ncb_95ci": [
+          -9.0,
+          64.0
+        ]
+      },
+      "by_stratum": {
+        "class": {
+          "bicycle": {
+            "removed_fp": 11,
+            "recovered_gt": 5,
+            "added_fp": 4,
+            "lost_gt": 4,
+            "helped": 16,
+            "hurt": 8,
+            "net_context_benefit": 8,
+            "ncb_95ci": [
+              -3.0,
+              21.0
+            ]
+          },
+          "horse": {
+            "removed_fp": 24,
+            "recovered_gt": 4,
+            "added_fp": 3,
+            "lost_gt": 7,
+            "helped": 28,
+            "hurt": 10,
+            "net_context_benefit": 18,
+            "ncb_95ci": [
+              5.0,
+              31.0
+            ]
+          },
+          "person": {
+            "removed_fp": 69,
+            "recovered_gt": 19,
+            "added_fp": 60,
+            "lost_gt": 26,
+            "helped": 88,
+            "hurt": 86,
+            "net_context_benefit": 2,
+            "ncb_95ci": [
+              -31.0,
+              34.0
+            ]
+          }
+        },
+        "size": {
+          "large": {
+            "removed_fp": 3,
+            "recovered_gt": 9,
+            "added_fp": 7,
+            "lost_gt": 1,
+            "helped": 12,
+            "hurt": 8,
+            "net_context_benefit": 4,
+            "ncb_95ci": [
+              -4.0,
+              13.0
+            ]
+          },
+          "medium": {
+            "removed_fp": 27,
+            "recovered_gt": 10,
+            "added_fp": 11,
+            "lost_gt": 16,
+            "helped": 37,
+            "hurt": 27,
+            "net_context_benefit": 10,
+            "ncb_95ci": [
+              -6.0,
+              26.0
+            ]
+          },
+          "small": {
+            "removed_fp": 74,
+            "recovered_gt": 9,
+            "added_fp": 49,
+            "lost_gt": 20,
+            "helped": 83,
+            "hurt": 69,
+            "net_context_benefit": 14,
+            "ncb_95ci": [
+              -18.0,
+              44.0
+            ]
+          }
+        },
+        "crowding": {
+          "crowded": {
+            "removed_fp": 71,
+            "recovered_gt": 20,
+            "added_fp": 18,
+            "lost_gt": 35,
+            "helped": 91,
+            "hurt": 53,
+            "net_context_benefit": 38,
+            "ncb_95ci": [
+              10.0,
+              65.0
+            ]
+          },
+          "uncrowded": {
+            "removed_fp": 33,
+            "recovered_gt": 8,
+            "added_fp": 49,
+            "lost_gt": 2,
+            "helped": 41,
+            "hurt": 51,
+            "net_context_benefit": -10,
+            "ncb_95ci": [
+              -36.0,
+              14.0
+            ]
+          }
+        },
+        "congruence": {
+          "next_to_hard_negative": {
+            "removed_fp": 17,
+            "recovered_gt": 3,
+            "added_fp": 2,
+            "lost_gt": 5,
+            "helped": 20,
+            "hurt": 7,
+            "net_context_benefit": 13,
+            "ncb_95ci": [
+              3.0,
+              25.0
+            ]
+          },
+          "other": {
+            "removed_fp": 36,
+            "recovered_gt": 19,
+            "added_fp": 57,
+            "lost_gt": 20,
+            "helped": 55,
+            "hurt": 77,
+            "net_context_benefit": -22,
+            "ncb_95ci": [
+              -53.0,
+              7.0
+            ]
+          },
+          "riding_positive": {
+            "removed_fp": 51,
+            "recovered_gt": 6,
+            "added_fp": 8,
+            "lost_gt": 12,
+            "helped": 57,
+            "hurt": 20,
+            "net_context_benefit": 37,
+            "ncb_95ci": [
+              18.0,
+              59.0
+            ]
+          }
+        },
+        "local_evidence": {
+          "no_probe": {
+            "removed_fp": 104,
+            "recovered_gt": 28,
+            "added_fp": 67,
+            "lost_gt": 37,
+            "helped": 132,
+            "hurt": 104,
+            "net_context_benefit": 28,
+            "ncb_95ci": [
+              -9.0,
+              64.0
+            ]
+          }
+        }
+      }
+    },
+    "B0_calibrated_to_RQ4_gate_without_CCA": {
+      "meaning": "scene + gated relation context",
+      "overall": {
+        "removed_fp": 111,
+        "recovered_gt": 37,
+        "added_fp": 55,
+        "lost_gt": 40,
+        "helped": 148,
+        "hurt": 95,
+        "net_context_benefit": 53,
+        "ncb_95ci": [
+          19.0,
+          87.0
+        ]
+      },
+      "by_stratum": {
+        "class": {
+          "bicycle": {
+            "removed_fp": 8,
+            "recovered_gt": 3,
+            "added_fp": 2,
+            "lost_gt": 3,
+            "helped": 11,
+            "hurt": 5,
+            "net_context_benefit": 6,
+            "ncb_95ci": [
+              -4.0,
+              17.0
+            ]
+          },
+          "horse": {
+            "removed_fp": 20,
+            "recovered_gt": 4,
+            "added_fp": 3,
+            "lost_gt": 5,
+            "helped": 24,
+            "hurt": 8,
+            "net_context_benefit": 16,
+            "ncb_95ci": [
+              5.0,
+              28.0
+            ]
+          },
+          "person": {
+            "removed_fp": 83,
+            "recovered_gt": 30,
+            "added_fp": 50,
+            "lost_gt": 32,
+            "helped": 113,
+            "hurt": 82,
+            "net_context_benefit": 31,
+            "ncb_95ci": [
+              1.9750000000000014,
+              61.0
+            ]
+          }
+        },
+        "size": {
+          "large": {
+            "removed_fp": 3,
+            "recovered_gt": 7,
+            "added_fp": 3,
+            "lost_gt": 2,
+            "helped": 10,
+            "hurt": 5,
+            "net_context_benefit": 5,
+            "ncb_95ci": [
+              -3.0,
+              14.0
+            ]
+          },
+          "medium": {
+            "removed_fp": 32,
+            "recovered_gt": 25,
+            "added_fp": 11,
+            "lost_gt": 15,
+            "helped": 57,
+            "hurt": 26,
+            "net_context_benefit": 31,
+            "ncb_95ci": [
+              14.0,
+              48.0
+            ]
+          },
+          "small": {
+            "removed_fp": 76,
+            "recovered_gt": 5,
+            "added_fp": 41,
+            "lost_gt": 23,
+            "helped": 81,
+            "hurt": 64,
+            "net_context_benefit": 17,
+            "ncb_95ci": [
+              -10.024999999999999,
+              45.0
+            ]
+          }
+        },
+        "crowding": {
+          "crowded": {
+            "removed_fp": 61,
+            "recovered_gt": 30,
+            "added_fp": 32,
+            "lost_gt": 39,
+            "helped": 91,
+            "hurt": 71,
+            "net_context_benefit": 20,
+            "ncb_95ci": [
+              -7.024999999999999,
+              46.024999999999864
+            ]
+          },
+          "uncrowded": {
+            "removed_fp": 50,
+            "recovered_gt": 7,
+            "added_fp": 23,
+            "lost_gt": 1,
+            "helped": 57,
+            "hurt": 24,
+            "net_context_benefit": 33,
+            "ncb_95ci": [
+              12.0,
+              54.0
+            ]
+          }
+        },
+        "congruence": {
+          "next_to_hard_negative": {
+            "removed_fp": 20,
+            "recovered_gt": 4,
+            "added_fp": 1,
+            "lost_gt": 7,
+            "helped": 24,
+            "hurt": 8,
+            "net_context_benefit": 16,
+            "ncb_95ci": [
+              5.0,
+              32.0
+            ]
+          },
+          "other": {
+            "removed_fp": 69,
+            "recovered_gt": 16,
+            "added_fp": 32,
+            "lost_gt": 26,
+            "helped": 85,
+            "hurt": 58,
+            "net_context_benefit": 27,
+            "ncb_95ci": [
+              1.0,
+              53.0
+            ]
+          },
+          "riding_positive": {
+            "removed_fp": 22,
+            "recovered_gt": 17,
+            "added_fp": 22,
+            "lost_gt": 7,
+            "helped": 39,
+            "hurt": 29,
+            "net_context_benefit": 10,
+            "ncb_95ci": [
+              -8.0,
+              28.0
+            ]
+          }
+        },
+        "local_evidence": {
+          "no_probe": {
+            "removed_fp": 111,
+            "recovered_gt": 37,
+            "added_fp": 55,
+            "lost_gt": 40,
+            "helped": 148,
+            "hurt": 95,
+            "net_context_benefit": 53,
+            "ncb_95ci": [
+              19.0,
+              87.0
+            ]
+          }
+        }
+      }
+    },
+    "B6_B7_always_to_RQ4_gate_without_CCA": {
+      "meaning": "what the gate changes vs. always on",
+      "overall": {
+        "removed_fp": 8,
+        "recovered_gt": 12,
+        "added_fp": 29,
+        "lost_gt": 4,
+        "helped": 20,
+        "hurt": 33,
+        "net_context_benefit": -13,
+        "ncb_95ci": [
+          -29.0,
+          2.0
+        ]
+      },
+      "by_stratum": {
+        "class": {
+          "bicycle": {
+            "removed_fp": 0,
+            "recovered_gt": 2,
+            "added_fp": 4,
+            "lost_gt": 1,
+            "helped": 2,
+            "hurt": 5,
+            "net_context_benefit": -3,
+            "ncb_95ci": [
+              -9.0,
+              2.0
+            ]
+          },
+          "horse": {
+            "removed_fp": 0,
+            "recovered_gt": 4,
+            "added_fp": 4,
+            "lost_gt": 0,
+            "helped": 4,
+            "hurt": 4,
+            "net_context_benefit": 0,
+            "ncb_95ci": [
+              -6.0,
+              5.0
+            ]
+          },
+          "person": {
+            "removed_fp": 8,
+            "recovered_gt": 6,
+            "added_fp": 21,
+            "lost_gt": 3,
+            "helped": 14,
+            "hurt": 24,
+            "net_context_benefit": -10,
+            "ncb_95ci": [
+              -24.0,
+              3.0249999999998636
+            ]
+          }
+        },
+        "size": {
+          "large": {
+            "removed_fp": 2,
+            "recovered_gt": 1,
+            "added_fp": 0,
+            "lost_gt": 0,
+            "helped": 3,
+            "hurt": 0,
+            "net_context_benefit": 3,
+            "ncb_95ci": [
+              0.0,
+              7.0
+            ]
+          },
+          "medium": {
+            "removed_fp": 3,
+            "recovered_gt": 4,
+            "added_fp": 9,
+            "lost_gt": 3,
+            "helped": 7,
+            "hurt": 12,
+            "net_context_benefit": -5,
+            "ncb_95ci": [
+              -15.0,
+              4.0
+            ]
+          },
+          "small": {
+            "removed_fp": 3,
+            "recovered_gt": 7,
+            "added_fp": 20,
+            "lost_gt": 1,
+            "helped": 10,
+            "hurt": 21,
+            "net_context_benefit": -11,
+            "ncb_95ci": [
+              -23.0,
+              0.0
+            ]
+          }
+        },
+        "crowding": {
+          "crowded": {
+            "removed_fp": 2,
+            "recovered_gt": 10,
+            "added_fp": 19,
+            "lost_gt": 4,
+            "helped": 12,
+            "hurt": 23,
+            "net_context_benefit": -11,
+            "ncb_95ci": [
+              -25.0,
+              2.0
+            ]
+          },
+          "uncrowded": {
+            "removed_fp": 6,
+            "recovered_gt": 2,
+            "added_fp": 10,
+            "lost_gt": 0,
+            "helped": 8,
+            "hurt": 10,
+            "net_context_benefit": -2,
+            "ncb_95ci": [
+              -11.0,
+              6.0
+            ]
+          }
+        },
+        "congruence": {
+          "next_to_hard_negative": {
+            "removed_fp": 0,
+            "recovered_gt": 0,
+            "added_fp": 4,
+            "lost_gt": 0,
+            "helped": 0,
+            "hurt": 4,
+            "net_context_benefit": -4,
+            "ncb_95ci": [
+              -9.0,
+              0.0
+            ]
+          },
+          "other": {
+            "removed_fp": 5,
+            "recovered_gt": 8,
+            "added_fp": 12,
+            "lost_gt": 1,
+            "helped": 13,
+            "hurt": 13,
+            "net_context_benefit": 0,
+            "ncb_95ci": [
+              -13.0,
+              12.0
+            ]
+          },
+          "riding_positive": {
+            "removed_fp": 3,
+            "recovered_gt": 4,
+            "added_fp": 13,
+            "lost_gt": 3,
+            "helped": 7,
+            "hurt": 16,
+            "net_context_benefit": -9,
+            "ncb_95ci": [
+              -19.0,
+              0.0
+            ]
+          }
+        },
+        "local_evidence": {
+          "no_probe": {
+            "removed_fp": 8,
+            "recovered_gt": 12,
+            "added_fp": 29,
+            "lost_gt": 4,
+            "helped": 20,
+            "hurt": 33,
+            "net_context_benefit": -13,
+            "ncb_95ci": [
+              -29.0,
+              2.0
+            ]
+          }
+        }
+      }
+    },
+    "B0_nms_to_B6_B7_always": {
+      "meaning": "raw detector score vs. always on (uncalibrated reference)",
+      "overall": {
+        "removed_fp": 199,
+        "recovered_gt": 13,
+        "added_fp": 27,
+        "lost_gt": 70,
+        "helped": 212,
+        "hurt": 97,
+        "net_context_benefit": 115,
+        "ncb_95ci": [
+          70.0,
+          162.02499999999986
+        ]
+      },
+      "by_stratum": {
+        "class": {
+          "bicycle": {
+            "removed_fp": 20,
+            "recovered_gt": 1,
+            "added_fp": 2,
+            "lost_gt": 7,
+            "helped": 21,
+            "hurt": 9,
+            "net_context_benefit": 12,
+            "ncb_95ci": [
+              -1.0,
+              27.0
+            ]
+          },
+          "horse": {
+            "removed_fp": 20,
+            "recovered_gt": 4,
+            "added_fp": 3,
+            "lost_gt": 5,
+            "helped": 24,
+            "hurt": 8,
+            "net_context_benefit": 16,
+            "ncb_95ci": [
+              5.0,
+              28.0
+            ]
+          },
+          "person": {
+            "removed_fp": 159,
+            "recovered_gt": 8,
+            "added_fp": 22,
+            "lost_gt": 58,
+            "helped": 167,
+            "hurt": 80,
+            "net_context_benefit": 87,
+            "ncb_95ci": [
+              48.975,
+              132.0
+            ]
+          }
+        },
+        "size": {
+          "large": {
+            "removed_fp": 6,
+            "recovered_gt": 3,
+            "added_fp": 5,
+            "lost_gt": 6,
+            "helped": 9,
+            "hurt": 11,
+            "net_context_benefit": -2,
+            "ncb_95ci": [
+              -11.0,
+              8.0
+            ]
+          },
+          "medium": {
+            "removed_fp": 49,
+            "recovered_gt": 9,
+            "added_fp": 4,
+            "lost_gt": 26,
+            "helped": 58,
+            "hurt": 30,
+            "net_context_benefit": 28,
+            "ncb_95ci": [
+              9.0,
+              49.0
+            ]
+          },
+          "small": {
+            "removed_fp": 144,
+            "recovered_gt": 1,
+            "added_fp": 18,
+            "lost_gt": 38,
+            "helped": 145,
+            "hurt": 56,
+            "net_context_benefit": 89,
+            "ncb_95ci": [
+              52.975,
+              130.0
+            ]
+          }
+        },
+        "crowding": {
+          "crowded": {
+            "removed_fp": 109,
+            "recovered_gt": 11,
+            "added_fp": 11,
+            "lost_gt": 63,
+            "helped": 120,
+            "hurt": 74,
+            "net_context_benefit": 46,
+            "ncb_95ci": [
+              12.0,
+              81.0
+            ]
+          },
+          "uncrowded": {
+            "removed_fp": 90,
+            "recovered_gt": 2,
+            "added_fp": 16,
+            "lost_gt": 7,
+            "helped": 92,
+            "hurt": 23,
+            "net_context_benefit": 69,
+            "ncb_95ci": [
+              41.0,
+              102.0
+            ]
+          }
+        },
+        "congruence": {
+          "next_to_hard_negative": {
+            "removed_fp": 34,
+            "recovered_gt": 1,
+            "added_fp": 1,
+            "lost_gt": 11,
+            "helped": 35,
+            "hurt": 12,
+            "net_context_benefit": 23,
+            "ncb_95ci": [
+              6.0,
+              44.024999999999864
+            ]
+          },
+          "other": {
+            "removed_fp": 112,
+            "recovered_gt": 5,
+            "added_fp": 15,
+            "lost_gt": 45,
+            "helped": 117,
+            "hurt": 60,
+            "net_context_benefit": 57,
+            "ncb_95ci": [
+              22.0,
+              97.0
+            ]
+          },
+          "riding_positive": {
+            "removed_fp": 53,
+            "recovered_gt": 7,
+            "added_fp": 11,
+            "lost_gt": 14,
+            "helped": 60,
+            "hurt": 25,
+            "net_context_benefit": 35,
+            "ncb_95ci": [
+              15.0,
+              57.0
+            ]
+          }
+        },
+        "local_evidence": {
+          "no_probe": {
+            "removed_fp": 199,
+            "recovered_gt": 13,
+            "added_fp": 27,
+            "lost_gt": 70,
+            "helped": 212,
+            "hurt": 97,
+            "net_context_benefit": 115,
+            "ncb_95ci": [
+              70.0,
+              162.02499999999986
+            ]
+          }
+        }
+      }
+    }
+  },
+  "ap_change_with_95ci": {
+    "B0_calibrated_to_B4_scene": {
+      "delta_ap50_points": 0.26101269179608266,
+      "ci95": [
+        -0.22324795224411778,
+        0.701298031827748
+      ],
+      "bootstrap_reps": 1000
+    },
+    "B0_calibrated_to_B5_npmi": {
+      "delta_ap50_points": 0.40679909560874705,
+      "ci95": [
+        -0.16823301104596206,
+        0.9065906663379543
+      ],
+      "bootstrap_reps": 1000
+    },
+    "B0_calibrated_to_B6_B7_always": {
+      "delta_ap50_points": 0.7371256134471764,
+      "ci95": [
+        0.10977666954134656,
+        1.32125792269304
+      ],
+      "bootstrap_reps": 1000
+    },
+    "B0_calibrated_to_RQ4_gate_without_CCA": {
+      "delta_ap50_points": 0.8469349246918796,
+      "ci95": [
+        0.2964518902559227,
+        1.3704677612329466
+      ],
+      "bootstrap_reps": 1000
+    },
+    "B4_scene_to_B6_B7_always": {
+      "delta_ap50_points": 0.47611292165109376,
+      "ci95": [
+        -0.04507415834057013,
+        1.009170758140593
+      ],
+      "bootstrap_reps": 1000
+    },
+    "B6_B7_always_to_RQ4_gate_without_CCA": {
+      "delta_ap50_points": 0.10980931124470317,
+      "ci95": [
+        -0.010819914824736186,
+        0.22883779866660703
+      ],
+      "bootstrap_reps": 1000
+    }
+  }
+}

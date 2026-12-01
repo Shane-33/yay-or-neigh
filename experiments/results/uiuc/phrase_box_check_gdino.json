@@ -1,0 +1,44 @@
+{
+  "cache": "phrase-mps.jsonl",
+  "n_test_images": 1544,
+  "ap50": {
+    "top_token_score": {
+      "union": {
+        "mean": 0.11090838875547165,
+        "person_riding_horse": 0.18880460426625428,
+        "person_riding_bicycle": 0.03301217324468903
+      },
+      "person": {
+        "mean": 0.09197802641223837,
+        "person_riding_horse": 0.14851810966329482,
+        "person_riding_bicycle": 0.035437943161181935
+      },
+      "partner": {
+        "mean": 0.10638637747438198,
+        "person_riding_horse": 0.1829930470325558,
+        "person_riding_bicycle": 0.02977970791620814
+      }
+    },
+    "riding_token_score": {
+      "union": {
+        "mean": 0.08675073448753845,
+        "person_riding_horse": 0.1311348000448189,
+        "person_riding_bicycle": 0.04236666893025799
+      },
+      "person": {
+        "mean": 0.09991145442041086,
+        "person_riding_horse": 0.15476840995915087,
+        "person_riding_bicycle": 0.04505449888167084
+      },
+      "partner": {
+        "mean": 0.06732006563117797,
+        "person_riding_horse": 0.10650750845088332,
+        "person_riding_bicycle": 0.02813262281147261
+      }
+    }
+  },
+  "phrase_boxes_with_a_matched_pair": {
+    "mapped": 495,
+    "total": 519
+  }
+}

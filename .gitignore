@@ -1,0 +1,21 @@
+# Benchmark images and images derived from them are not redistributed (see README, "Data").
+experiments/data/*/images/
+experiments/data/cca-rendered/
+hico_misbinding/data/images/
+*.jpg
+*.jpeg
+
+# Downloads, weights and environments
+experiments/downloads/
+weights/
+.venv*/
+__pycache__/
+*.pyc
+
+# System and run logs
+.DS_Store
+*.log
+experiments/results/logs/
+
+# Image bundles shared outside GitHub
+*.zip

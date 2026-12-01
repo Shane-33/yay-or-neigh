@@ -1,0 +1,8 @@
+{
+  "detector": "mobile",
+  "manifest_sha256": "a31e27248d0ef91a5b0df3843dcdbc5eefb0e4677054969e660d112913852f54",
+  "short_edge": 320,
+  "torch": "2.8.0",
+  "torchvision": "0.23.0",
+  "max_edge": 704
+}

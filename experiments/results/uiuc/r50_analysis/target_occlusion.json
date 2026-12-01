@@ -1,0 +1,1142 @@
+{
+  "n_fixed_person_boxes": 81,
+  "median_partner_effect_clear_pp": 0.03358721733093262,
+  "median_partner_effect_occluded_pp": 1.3009369373321533,
+  "paired_median_interaction_pp": 1.196730136871338,
+  "rows": [
+    {
+      "image_id": "3000_000013",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        319,
+        219,
+        522,
+        307
+      ],
+      "s_full": 0.9998325109481812,
+      "s_partner_removed": 0.9994819760322571,
+      "s_occluded_with_partner": 0.9766373634338379,
+      "s_occluded_without_partner": 0.8854566216468811
+    },
+    {
+      "image_id": "3000_000071",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        201,
+        417,
+        484,
+        549
+      ],
+      "s_full": 0.9900290369987488,
+      "s_partner_removed": 0.9904753565788269,
+      "s_occluded_with_partner": 0.5790785551071167,
+      "s_occluded_without_partner": 0.8747475743293762
+    },
+    {
+      "image_id": "3000_000172",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        256,
+        219,
+        341,
+        280
+      ],
+      "s_full": 0.9981846213340759,
+      "s_partner_removed": 0.9988546371459961,
+      "s_occluded_with_partner": 0.9972260594367981,
+      "s_occluded_without_partner": 0.9958516359329224
+    },
+    {
+      "image_id": "3000_000224",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        125,
+        73,
+        192,
+        108
+      ],
+      "s_full": 0.9994930028915405,
+      "s_partner_removed": 0.999360978603363,
+      "s_occluded_with_partner": 0.998046875,
+      "s_occluded_without_partner": 0.9974126219749451
+    },
+    {
+      "image_id": "3000_000270",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        165,
+        232,
+        264,
+        313
+      ],
+      "s_full": 0.9985955357551575,
+      "s_partner_removed": 0.998306155204773,
+      "s_occluded_with_partner": 0.9083051085472107,
+      "s_occluded_without_partner": 0.8243220448493958
+    },
+    {
+      "image_id": "3000_000272",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        276,
+        250,
+        314,
+        280
+      ],
+      "s_full": 0.30994948744773865,
+      "s_partner_removed": 0.8924974799156189,
+      "s_occluded_with_partner": 0.374612033367157,
+      "s_occluded_without_partner": 0.8917490839958191
+    },
+    {
+      "image_id": "3000_000284",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        443,
+        181,
+        641,
+        263
+      ],
+      "s_full": 0.9996577501296997,
+      "s_partner_removed": 0.9988756775856018,
+      "s_occluded_with_partner": 0.9964187145233154,
+      "s_occluded_without_partner": 0.9807354807853699
+    },
+    {
+      "image_id": "3000_000296",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        303,
+        175,
+        509,
+        280
+      ],
+      "s_full": 0.9997261166572571,
+      "s_partner_removed": 0.9995847344398499,
+      "s_occluded_with_partner": 0.9947459697723389,
+      "s_occluded_without_partner": 0.9957075119018555
+    },
+    {
+      "image_id": "3000_000318",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        228,
+        171,
+        482,
+        257
+      ],
+      "s_full": 0.9963207244873047,
+      "s_partner_removed": 0.989482045173645,
+      "s_occluded_with_partner": 0.25750911235809326,
+      "s_occluded_without_partner": 0.12560521066188812
+    },
+    {
+      "image_id": "3000_000319",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        154,
+        231,
+        433,
+        316
+      ],
+      "s_full": 0.9976796507835388,
+      "s_partner_removed": 0.9921923279762268,
+      "s_occluded_with_partner": 0.13388027250766754,
+      "s_occluded_without_partner": 0.12507237493991852
+    },
+    {
+      "image_id": "3000_000345",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        518,
+        233,
+        677,
+        331
+      ],
+      "s_full": 0.999630331993103,
+      "s_partner_removed": 0.9996660947799683,
+      "s_occluded_with_partner": 0.9974840879440308,
+      "s_occluded_without_partner": 0.9966848492622375
+    },
+    {
+      "image_id": "3000_000385",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        50,
+        222,
+        188,
+        294
+      ],
+      "s_full": 0.998261034488678,
+      "s_partner_removed": 0.9979087114334106,
+      "s_occluded_with_partner": 0.9660384058952332,
+      "s_occluded_without_partner": 0.9791691899299622
+    },
+    {
+      "image_id": "3000_000392",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        92,
+        166,
+        196,
+        244
+      ],
+      "s_full": 0.9978042244911194,
+      "s_partner_removed": 0.9980085492134094,
+      "s_occluded_with_partner": 0.9934651255607605,
+      "s_occluded_without_partner": 0.9933416247367859
+    },
+    {
+      "image_id": "3000_000394",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        206,
+        141,
+        266,
+        192
+      ],
+      "s_full": 0.9944301247596741,
+      "s_partner_removed": 0.9980676770210266,
+      "s_occluded_with_partner": 0.9825787544250488,
+      "s_occluded_without_partner": 0.9940324425697327
+    },
+    {
+      "image_id": "3000_000446",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        500,
+        240,
+        603,
+        300
+      ],
+      "s_full": 0.9971492886543274,
+      "s_partner_removed": 0.997899055480957,
+      "s_occluded_with_partner": 0.9665567874908447,
+      "s_occluded_without_partner": 0.982471764087677
+    },
+    {
+      "image_id": "3000_000454",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        241,
+        151,
+        593,
+        240
+      ],
+      "s_full": 0.9954578876495361,
+      "s_partner_removed": 0.9975577592849731,
+      "s_occluded_with_partner": 0.3622283339500427,
+      "s_occluded_without_partner": 0.29249948263168335
+    },
+    {
+      "image_id": "3000_000460",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        144,
+        188,
+        383,
+        308
+      ],
+      "s_full": 0.9990621209144592,
+      "s_partner_removed": 0.9994804263114929,
+      "s_occluded_with_partner": 0.9404176473617554,
+      "s_occluded_without_partner": 0.9237844944000244
+    },
+    {
+      "image_id": "3000_000488",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        116,
+        128,
+        265,
+        191
+      ],
+      "s_full": 0.9926096796989441,
+      "s_partner_removed": 0.527725875377655,
+      "s_occluded_with_partner": 0.8559987545013428,
+      "s_occluded_without_partner": 0.5961440801620483
+    },
+    {
+      "image_id": "3000_000503",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        301,
+        269,
+        442,
+        353
+      ],
+      "s_full": 0.9995384216308594,
+      "s_partner_removed": 0.9992935657501221,
+      "s_occluded_with_partner": 0.9960929751396179,
+      "s_occluded_without_partner": 0.9940937161445618
+    },
+    {
+      "image_id": "3000_000556",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        329,
+        172,
+        415,
+        238
+      ],
+      "s_full": 0.9991723299026489,
+      "s_partner_removed": 0.9993667006492615,
+      "s_occluded_with_partner": 0.9891862273216248,
+      "s_occluded_without_partner": 0.9939728379249573
+    },
+    {
+      "image_id": "3000_000581",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        87,
+        110,
+        145,
+        140
+      ],
+      "s_full": 0.9976317882537842,
+      "s_partner_removed": 0.9987444877624512,
+      "s_occluded_with_partner": 0.942753255367279,
+      "s_occluded_without_partner": 0.9920485615730286
+    },
+    {
+      "image_id": "3000_000656",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        149,
+        159,
+        334,
+        261
+      ],
+      "s_full": 0.9993972778320312,
+      "s_partner_removed": 0.998211145401001,
+      "s_occluded_with_partner": 0.924068808555603,
+      "s_occluded_without_partner": 0.7976265549659729
+    },
+    {
+      "image_id": "3000_000724",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        147,
+        76,
+        188,
+        98
+      ],
+      "s_full": 0.9959151148796082,
+      "s_partner_removed": 0.994683563709259,
+      "s_occluded_with_partner": 0.9598420858383179,
+      "s_occluded_without_partner": 0.8377464413642883
+    },
+    {
+      "image_id": "3000_000732",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        157,
+        268,
+        334,
+        374
+      ],
+      "s_full": 0.9990140199661255,
+      "s_partner_removed": 0.9079442620277405,
+      "s_occluded_with_partner": 0.8142949938774109,
+      "s_occluded_without_partner": 0.4461708664894104
+    },
+    {
+      "image_id": "3000_000748",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        16,
+        309,
+        206,
+        365
+      ],
+      "s_full": 0.9950761198997498,
+      "s_partner_removed": 0.9978970289230347,
+      "s_occluded_with_partner": 0.7932993769645691,
+      "s_occluded_without_partner": 0.8328204154968262
+    },
+    {
+      "image_id": "3000_000766",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        94,
+        319,
+        335,
+        418
+      ],
+      "s_full": 0.9986152648925781,
+      "s_partner_removed": 0.9956711530685425,
+      "s_occluded_with_partner": 0.8529080152511597,
+      "s_occluded_without_partner": 0.38923460245132446
+    },
+    {
+      "image_id": "3000_000797",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        177,
+        124,
+        269,
+        180
+      ],
+      "s_full": 0.9968132376670837,
+      "s_partner_removed": 0.9966548681259155,
+      "s_occluded_with_partner": 0.9196234345436096,
+      "s_occluded_without_partner": 0.8480944037437439
+    },
+    {
+      "image_id": "3000_000862",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        319,
+        190,
+        460,
+        254
+      ],
+      "s_full": 0.9997550845146179,
+      "s_partner_removed": 0.9994192123413086,
+      "s_occluded_with_partner": 0.9991650581359863,
+      "s_occluded_without_partner": 0.9990869760513306
+    },
+    {
+      "image_id": "3000_000894",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        56,
+        295,
+        282,
+        414
+      ],
+      "s_full": 0.9958608746528625,
+      "s_partner_removed": 0.9907283782958984,
+      "s_occluded_with_partner": 0.43227043747901917,
+      "s_occluded_without_partner": 0.18552950024604797
+    },
+    {
+      "image_id": "3000_000943",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        214,
+        108,
+        300,
+        161
+      ],
+      "s_full": 0.9991081357002258,
+      "s_partner_removed": 0.9962942004203796,
+      "s_occluded_with_partner": 0.9913609623908997,
+      "s_occluded_without_partner": 0.9766021370887756
+    },
+    {
+      "image_id": "3000_000971",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        404,
+        432,
+        561,
+        510
+      ],
+      "s_full": 0.9997075200080872,
+      "s_partner_removed": 0.9997512698173523,
+      "s_occluded_with_partner": 0.9835382103919983,
+      "s_occluded_without_partner": 0.9805412888526917
+    },
+    {
+      "image_id": "3000_000984",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        550,
+        217,
+        600,
+        271
+      ],
+      "s_full": 0.9994069337844849,
+      "s_partner_removed": 0.9994463324546814,
+      "s_occluded_with_partner": 0.9988994598388672,
+      "s_occluded_without_partner": 0.9988182187080383
+    },
+    {
+      "image_id": "3000_000991",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        52,
+        172,
+        208,
+        270
+      ],
+      "s_full": 0.9985438585281372,
+      "s_partner_removed": 0.9899675846099854,
+      "s_occluded_with_partner": 0.7120741605758667,
+      "s_occluded_without_partner": 0.2018599808216095
+    },
+    {
+      "image_id": "3000_001011",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        186,
+        186,
+        321,
+        232
+      ],
+      "s_full": 0.9997298121452332,
+      "s_partner_removed": 0.9990671277046204,
+      "s_occluded_with_partner": 0.9978026747703552,
+      "s_occluded_without_partner": 0.9908804893493652
+    },
+    {
+      "image_id": "3000_001021",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        131,
+        161,
+        218,
+        223
+      ],
+      "s_full": 0.9990918636322021,
+      "s_partner_removed": 0.9988075494766235,
+      "s_occluded_with_partner": 0.9830513000488281,
+      "s_occluded_without_partner": 0.9707996845245361
+    },
+    {
+      "image_id": "3000_001119",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        133,
+        291,
+        238,
+        376
+      ],
+      "s_full": 0.9985621571540833,
+      "s_partner_removed": 0.9982538819313049,
+      "s_occluded_with_partner": 0.9976692795753479,
+      "s_occluded_without_partner": 0.9967255592346191
+    },
+    {
+      "image_id": "3000_001152",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        151,
+        401,
+        299,
+        511
+      ],
+      "s_full": 0.9625146985054016,
+      "s_partner_removed": 0.9960540533065796,
+      "s_occluded_with_partner": 0.873071014881134,
+      "s_occluded_without_partner": 0.9770687222480774
+    },
+    {
+      "image_id": "3000_001180",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        304,
+        327,
+        554,
+        465
+      ],
+      "s_full": 0.9996209144592285,
+      "s_partner_removed": 0.9994614720344543,
+      "s_occluded_with_partner": 0.9975159168243408,
+      "s_occluded_without_partner": 0.9952707886695862
+    },
+    {
+      "image_id": "3000_001237",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        166,
+        93,
+        210,
+        115
+      ],
+      "s_full": 0.9969968795776367,
+      "s_partner_removed": 0.9652981758117676,
+      "s_occluded_with_partner": 0.9684501886367798,
+      "s_occluded_without_partner": 0.679560124874115
+    },
+    {
+      "image_id": "3000_001258",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        80,
+        67,
+        132,
+        98
+      ],
+      "s_full": 0.9986465573310852,
+      "s_partner_removed": 0.9988346695899963,
+      "s_occluded_with_partner": 0.9948192238807678,
+      "s_occluded_without_partner": 0.9932491779327393
+    },
+    {
+      "image_id": "3000_001283",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        73,
+        220,
+        335,
+        310
+      ],
+      "s_full": 0.9929344654083252,
+      "s_partner_removed": 0.9972827434539795,
+      "s_occluded_with_partner": 0.6036385297775269,
+      "s_occluded_without_partner": 0.810826301574707
+    },
+    {
+      "image_id": "3000_001296",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        467,
+        202,
+        614,
+        275
+      ],
+      "s_full": 0.9992714524269104,
+      "s_partner_removed": 0.998414158821106,
+      "s_occluded_with_partner": 0.989220917224884,
+      "s_occluded_without_partner": 0.9383537173271179
+    },
+    {
+      "image_id": "3000_001300",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        177,
+        165,
+        350,
+        255
+      ],
+      "s_full": 0.9997355341911316,
+      "s_partner_removed": 0.9995483756065369,
+      "s_occluded_with_partner": 0.9891728162765503,
+      "s_occluded_without_partner": 0.9761634469032288
+    },
+    {
+      "image_id": "3000_001330",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        632,
+        308,
+        782,
+        386
+      ],
+      "s_full": 0.9985523819923401,
+      "s_partner_removed": 0.9941540360450745,
+      "s_occluded_with_partner": 0.9801770448684692,
+      "s_occluded_without_partner": 0.8819544911384583
+    },
+    {
+      "image_id": "3000_001412",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        521,
+        289,
+        763,
+        402
+      ],
+      "s_full": 0.9992750287055969,
+      "s_partner_removed": 0.9987950325012207,
+      "s_occluded_with_partner": 0.9435563087463379,
+      "s_occluded_without_partner": 0.7168098092079163
+    },
+    {
+      "image_id": "3000_001418",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        213,
+        132,
+        269,
+        158
+      ],
+      "s_full": 0.9974156618118286,
+      "s_partner_removed": 0.9868518710136414,
+      "s_occluded_with_partner": 0.4057464003562927,
+      "s_occluded_without_partner": 0.5515236854553223
+    },
+    {
+      "image_id": "3000_001429",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        337,
+        319,
+        651,
+        461
+      ],
+      "s_full": 0.99831223487854,
+      "s_partner_removed": 0.9953097701072693,
+      "s_occluded_with_partner": 0.9860215783119202,
+      "s_occluded_without_partner": 0.7548128366470337
+    },
+    {
+      "image_id": "3000_001441",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        197,
+        125,
+        264,
+        170
+      ],
+      "s_full": 0.9989952445030212,
+      "s_partner_removed": 0.999067485332489,
+      "s_occluded_with_partner": 0.997268557548523,
+      "s_occluded_without_partner": 0.9971299767494202
+    },
+    {
+      "image_id": "3000_001588",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        469,
+        305,
+        581,
+        354
+      ],
+      "s_full": 0.996461808681488,
+      "s_partner_removed": 0.9969983100891113,
+      "s_occluded_with_partner": 0.9405987858772278,
+      "s_occluded_without_partner": 0.9695274233818054
+    },
+    {
+      "image_id": "3000_001696",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        141,
+        187,
+        187,
+        215
+      ],
+      "s_full": 0.9993290901184082,
+      "s_partner_removed": 0.999257504940033,
+      "s_occluded_with_partner": 0.996901273727417,
+      "s_occluded_without_partner": 0.9966925382614136
+    },
+    {
+      "image_id": "3000_001725",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        37,
+        170,
+        143,
+        262
+      ],
+      "s_full": 0.9981597065925598,
+      "s_partner_removed": 0.997130811214447,
+      "s_occluded_with_partner": 0.8473556041717529,
+      "s_occluded_without_partner": 0.7912747263908386
+    },
+    {
+      "image_id": "3000_001770",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        215,
+        259,
+        301,
+        313
+      ],
+      "s_full": 0.9978017210960388,
+      "s_partner_removed": 0.9983408451080322,
+      "s_occluded_with_partner": 0.9555570483207703,
+      "s_occluded_without_partner": 0.9807028770446777
+    },
+    {
+      "image_id": "3000_001840",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        90,
+        423,
+        274,
+        560
+      ],
+      "s_full": 0.9988917708396912,
+      "s_partner_removed": 0.99810791015625,
+      "s_occluded_with_partner": 0.9167254567146301,
+      "s_occluded_without_partner": 0.8562474250793457
+    },
+    {
+      "image_id": "3000_001863",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        272,
+        212,
+        554,
+        345
+      ],
+      "s_full": 0.9994645714759827,
+      "s_partner_removed": 0.9994516968727112,
+      "s_occluded_with_partner": 0.904909610748291,
+      "s_occluded_without_partner": 0.8659970760345459
+    },
+    {
+      "image_id": "3000_002005",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        445,
+        189,
+        566,
+        259
+      ],
+      "s_full": 0.9997895359992981,
+      "s_partner_removed": 0.9995631575584412,
+      "s_occluded_with_partner": 0.9907554984092712,
+      "s_occluded_without_partner": 0.966198205947876
+    },
+    {
+      "image_id": "3000_002042",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        463,
+        273,
+        559,
+        326
+      ],
+      "s_full": 0.9978435039520264,
+      "s_partner_removed": 0.9971714615821838,
+      "s_occluded_with_partner": 0.9960311055183411,
+      "s_occluded_without_partner": 0.9945840239524841
+    },
+    {
+      "image_id": "3000_002062",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        253,
+        191,
+        555,
+        305
+      ],
+      "s_full": 0.9994797110557556,
+      "s_partner_removed": 0.9990405440330505,
+      "s_occluded_with_partner": 0.8625004887580872,
+      "s_occluded_without_partner": 0.5727253556251526
+    },
+    {
+      "image_id": "3000_002065",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        322,
+        296,
+        398,
+        350
+      ],
+      "s_full": 0.9892815351486206,
+      "s_partner_removed": 0.9882863163948059,
+      "s_occluded_with_partner": 0.9576700925827026,
+      "s_occluded_without_partner": 0.9575636386871338
+    },
+    {
+      "image_id": "3000_002158",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        160,
+        438,
+        486,
+        558
+      ],
+      "s_full": 0.9737367630004883,
+      "s_partner_removed": 0.8997035026550293,
+      "s_occluded_with_partner": 0.9293057918548584,
+      "s_occluded_without_partner": 0.7576923370361328
+    },
+    {
+      "image_id": "3000_002200",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        325,
+        195,
+        541,
+        275
+      ],
+      "s_full": 0.9993951320648193,
+      "s_partner_removed": 0.9988407492637634,
+      "s_occluded_with_partner": 0.9908720850944519,
+      "s_occluded_without_partner": 0.9775916337966919
+    },
+    {
+      "image_id": "3000_002239",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        107,
+        195,
+        193,
+        234
+      ],
+      "s_full": 0.9970086216926575,
+      "s_partner_removed": 0.9745869636535645,
+      "s_occluded_with_partner": 0.932307243347168,
+      "s_occluded_without_partner": 0.7899909615516663
+    },
+    {
+      "image_id": "3000_002260",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        116,
+        84,
+        169,
+        122
+      ],
+      "s_full": 0.9980785846710205,
+      "s_partner_removed": 0.9909699559211731,
+      "s_occluded_with_partner": 0.8510669469833374,
+      "s_occluded_without_partner": 0.4948747158050537
+    },
+    {
+      "image_id": "3000_002269",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        197,
+        253,
+        556,
+        410
+      ],
+      "s_full": 0.9961726069450378,
+      "s_partner_removed": 0.9963552951812744,
+      "s_occluded_with_partner": 0.9209389090538025,
+      "s_occluded_without_partner": 0.803134560585022
+    },
+    {
+      "image_id": "3000_002342",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        445,
+        231,
+        529,
+        281
+      ],
+      "s_full": 0.9982787370681763,
+      "s_partner_removed": 0.9989689588546753,
+      "s_occluded_with_partner": 0.9707330465316772,
+      "s_occluded_without_partner": 0.9932613968849182
+    },
+    {
+      "image_id": "3000_002351",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        159,
+        221,
+        257,
+        285
+      ],
+      "s_full": 0.9988924860954285,
+      "s_partner_removed": 0.9984488487243652,
+      "s_occluded_with_partner": 0.9923235177993774,
+      "s_occluded_without_partner": 0.9848586916923523
+    },
+    {
+      "image_id": "3000_002406",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        43,
+        120,
+        243,
+        198
+      ],
+      "s_full": 0.9674848318099976,
+      "s_partner_removed": 0.9744155406951904,
+      "s_occluded_with_partner": 0.9300541877746582,
+      "s_occluded_without_partner": 0.7755318284034729
+    },
+    {
+      "image_id": "3000_002410",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        283,
+        152,
+        411,
+        227
+      ],
+      "s_full": 0.9983561635017395,
+      "s_partner_removed": 0.9971621632575989,
+      "s_occluded_with_partner": 0.9725884199142456,
+      "s_occluded_without_partner": 0.9562636613845825
+    },
+    {
+      "image_id": "3000_002526",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        323,
+        332,
+        491,
+        401
+      ],
+      "s_full": 0.9990677237510681,
+      "s_partner_removed": 0.9981353282928467,
+      "s_occluded_with_partner": 0.8526074886322021,
+      "s_occluded_without_partner": 0.683259129524231
+    },
+    {
+      "image_id": "3000_002568",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        516,
+        338,
+        684,
+        441
+      ],
+      "s_full": 0.9979914426803589,
+      "s_partner_removed": 0.9991322159767151,
+      "s_occluded_with_partner": 0.9849202632904053,
+      "s_occluded_without_partner": 0.9949684739112854
+    },
+    {
+      "image_id": "3000_002583",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        600,
+        197,
+        693,
+        269
+      ],
+      "s_full": 0.9974220991134644,
+      "s_partner_removed": 0.9973123073577881,
+      "s_occluded_with_partner": 0.9955376386642456,
+      "s_occluded_without_partner": 0.9954206347465515
+    },
+    {
+      "image_id": "3000_002617",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        126,
+        244,
+        234,
+        308
+      ],
+      "s_full": 0.9997840523719788,
+      "s_partner_removed": 0.9993372559547424,
+      "s_occluded_with_partner": 0.9970044493675232,
+      "s_occluded_without_partner": 0.9925047159194946
+    },
+    {
+      "image_id": "3000_002630",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        417,
+        218,
+        521,
+        332
+      ],
+      "s_full": 0.993453860282898,
+      "s_partner_removed": 0.9902083873748779,
+      "s_occluded_with_partner": 0.9907806515693665,
+      "s_occluded_without_partner": 0.9667170643806458
+    },
+    {
+      "image_id": "3000_002664",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        135,
+        371,
+        330,
+        473
+      ],
+      "s_full": 0.9991928935050964,
+      "s_partner_removed": 0.9991093277931213,
+      "s_occluded_with_partner": 0.9957184195518494,
+      "s_occluded_without_partner": 0.9964878559112549
+    },
+    {
+      "image_id": "3000_002688",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        148,
+        94,
+        214,
+        125
+      ],
+      "s_full": 0.9914494156837463,
+      "s_partner_removed": 0.9702248573303223,
+      "s_occluded_with_partner": 0.94817054271698,
+      "s_occluded_without_partner": 0.7360572814941406
+    },
+    {
+      "image_id": "3000_002694",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        473,
+        274,
+        585,
+        362
+      ],
+      "s_full": 0.998873770236969,
+      "s_partner_removed": 0.9983310103416443,
+      "s_occluded_with_partner": 0.993645191192627,
+      "s_occluded_without_partner": 0.9876083731651306
+    },
+    {
+      "image_id": "3000_002708",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        157,
+        113,
+        277,
+        162
+      ],
+      "s_full": 0.9957452416419983,
+      "s_partner_removed": 0.9941287040710449,
+      "s_occluded_with_partner": 0.7243855595588684,
+      "s_occluded_without_partner": 0.17607998847961426
+    },
+    {
+      "image_id": "3000_002852",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        244,
+        176,
+        353,
+        250
+      ],
+      "s_full": 0.9984143972396851,
+      "s_partner_removed": 0.9970511198043823,
+      "s_occluded_with_partner": 0.7227118015289307,
+      "s_occluded_without_partner": 0.44570305943489075
+    },
+    {
+      "image_id": "3000_002950",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        238,
+        142,
+        326,
+        202
+      ],
+      "s_full": 0.9964233040809631,
+      "s_partner_removed": 0.9955888986587524,
+      "s_occluded_with_partner": 0.8035109639167786,
+      "s_occluded_without_partner": 0.5332350134849548
+    },
+    {
+      "image_id": "3000_002967",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        93,
+        238,
+        361,
+        357
+      ],
+      "s_full": 0.9996215105056763,
+      "s_partner_removed": 0.9991877675056458,
+      "s_occluded_with_partner": 0.9266473054885864,
+      "s_occluded_without_partner": 0.8891496658325195
+    },
+    {
+      "image_id": "3000_003002",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        50,
+        293,
+        311,
+        448
+      ],
+      "s_full": 0.998838484287262,
+      "s_partner_removed": 0.9992050528526306,
+      "s_occluded_with_partner": 0.9290654063224792,
+      "s_occluded_without_partner": 0.9328782558441162
+    },
+    {
+      "image_id": "3000_003020",
+      "candidate_id": 0,
+      "occluded_pixels_xyxy": [
+        161,
+        393,
+        401,
+        491
+      ],
+      "s_full": 0.9919254183769226,
+      "s_partner_removed": 0.9958702921867371,
+      "s_occluded_with_partner": 0.8970261216163635,
+      "s_occluded_without_partner": 0.7562267780303955
+    }
+  ]
+}

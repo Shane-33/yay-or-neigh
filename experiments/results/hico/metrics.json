@@ -1,0 +1,259 @@
+{
+  "n_images": 160,
+  "n_annotated_objects": 1183,
+  "n_interventions": 120,
+  "images_by_group": {
+    "shared_partner": 80,
+    "separate_partners": 80
+  },
+  "interventions_by_group": {
+    "shared_partner": 61,
+    "separate_partners": 59
+  },
+  "swapped_endpoint": {
+    "actor": 97,
+    "object": 23
+  },
+  "wrong_evidence": {
+    "unmatched_endpoint": 50,
+    "unlisted_for_annotated_instances": 70
+  },
+  "median_pvic_score": 0.5951802432537079,
+  "median_verb_probability": 0.7674740850925446,
+  "primary_threshold": 0.5,
+  "logit_weight": 2.0,
+  "bootstrap_95ci_net_errors_per_100_images": {
+    "none": {
+      "fp": [
+        1.875,
+        8.75
+      ],
+      "fn": [
+        -3.125,
+        0.0
+      ]
+    },
+    "correct": {
+      "fp": [
+        1.875,
+        8.75
+      ],
+      "fn": [
+        -3.125,
+        0.0
+      ]
+    }
+  },
+  "runs": [
+    {
+      "threshold": 0.25,
+      "fixed_label_budget": false,
+      "evidence": "verb_probability",
+      "totals": {
+        "none": {
+          "tp": 795,
+          "fp": 968,
+          "fn": 388
+        },
+        "correct": {
+          "tp": 795,
+          "fp": 968,
+          "fn": 388
+        },
+        "wrong": {
+          "tp": 796,
+          "fp": 972,
+          "fn": 387
+        }
+      },
+      "wrong_vs_none": {
+        "fp": {
+          "new": 4,
+          "removed": 0
+        },
+        "fn": {
+          "new": 0,
+          "removed": 1
+        }
+      },
+      "wrong_vs_correct": {
+        "fp": {
+          "new": 4,
+          "removed": 0
+        },
+        "fn": {
+          "new": 0,
+          "removed": 1
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "fixed_label_budget": false,
+      "evidence": "verb_probability",
+      "totals": {
+        "none": {
+          "tp": 754,
+          "fp": 542,
+          "fn": 429
+        },
+        "correct": {
+          "tp": 754,
+          "fp": 542,
+          "fn": 429
+        },
+        "wrong": {
+          "tp": 756,
+          "fp": 550,
+          "fn": 427
+        }
+      },
+      "wrong_vs_none": {
+        "fp": {
+          "new": 8,
+          "removed": 0
+        },
+        "fn": {
+          "new": 0,
+          "removed": 2
+        }
+      },
+      "wrong_vs_correct": {
+        "fp": {
+          "new": 8,
+          "removed": 0
+        },
+        "fn": {
+          "new": 0,
+          "removed": 2
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "fixed_label_budget": false,
+      "evidence": "pvic_score",
+      "totals": {
+        "none": {
+          "tp": 754,
+          "fp": 542,
+          "fn": 429
+        },
+        "correct": {
+          "tp": 754,
+          "fp": 542,
+          "fn": 429
+        },
+        "wrong": {
+          "tp": 756,
+          "fp": 549,
+          "fn": 427
+        }
+      },
+      "wrong_vs_none": {
+        "fp": {
+          "new": 7,
+          "removed": 0
+        },
+        "fn": {
+          "new": 0,
+          "removed": 2
+        }
+      },
+      "wrong_vs_correct": {
+        "fp": {
+          "new": 7,
+          "removed": 0
+        },
+        "fn": {
+          "new": 0,
+          "removed": 2
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "fixed_label_budget": true,
+      "evidence": "verb_probability",
+      "totals": {
+        "none": {
+          "tp": 754,
+          "fp": 542,
+          "fn": 429
+        },
+        "correct": {
+          "tp": 754,
+          "fp": 542,
+          "fn": 429
+        },
+        "wrong": {
+          "tp": 753,
+          "fp": 543,
+          "fn": 430
+        }
+      },
+      "wrong_vs_none": {
+        "fp": {
+          "new": 3,
+          "removed": 2
+        },
+        "fn": {
+          "new": 1,
+          "removed": 0
+        }
+      },
+      "wrong_vs_correct": {
+        "fp": {
+          "new": 3,
+          "removed": 2
+        },
+        "fn": {
+          "new": 1,
+          "removed": 0
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "fixed_label_budget": false,
+      "evidence": "verb_probability",
+      "totals": {
+        "none": {
+          "tp": 676,
+          "fp": 233,
+          "fn": 507
+        },
+        "correct": {
+          "tp": 683,
+          "fp": 233,
+          "fn": 500
+        },
+        "wrong": {
+          "tp": 684,
+          "fp": 242,
+          "fn": 499
+        }
+      },
+      "wrong_vs_none": {
+        "fp": {
+          "new": 9,
+          "removed": 0
+        },
+        "fn": {
+          "new": 0,
+          "removed": 8
+        }
+      },
+      "wrong_vs_correct": {
+        "fp": {
+          "new": 9,
+          "removed": 0
+        },
+        "fn": {
+          "new": 3,
+          "removed": 4
+        }
+      }
+    }
+  ]
+}
