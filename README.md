@@ -15,7 +15,7 @@ Full tables, statistics and figure captions are in [`experiments/RESULTS.md`](ex
 
 ![Change in object AP from explicit relational context across nine detectors](figures/fig2_detector_sweep.png)
 
-- Including visual pharases does not improve overall accuracy rate following the original paper's decoding algorithm on modern detector results. On dataset specific examination, the adapted contextual decoder transfers unevenly to UnRel. On the person, bicycle and horse categories, the standardized decoder with phrase context scores 77.70% core mAP @0.5, which is 4.95 points more compared with the same decoder without phrase context (95% paired bootstrap CI: +2.25 to +6.81). However, it remains below NMS at 81.14%. Phrase context does not significantly improve the original or balanced decoder variants. These results suggest that phrases can help a particular contextual decoder configuration. The decoder does not generally beats NMS, with more details in later parts.
+- Including visual phrases does not improve overall accuracy rate following the original paper's decoding algorithm on modern detector results. On dataset specific examination, the adapted contextual decoder transfers unevenly to UnRel. On the person, bicycle and horse categories, the standardized decoder with phrase context scores 77.70% core mAP@0.5, which is 4.95 points more compared with the same decoder without phrase context (95% paired bootstrap CI: +2.25 to +6.81). However, it remains below NMS at 81.14%. Phrase context does not significantly improve the original or balanced decoder variants. These results suggest that phrases can help a particular contextual decoder configuration.
 <img width="1681" height="658" alt="phrase_contribution_unrel" src="https://github.com/user-attachments/assets/4152519b-515d-4448-8ae2-facb928be5a0" />
 
 *Note: Phrase context's contribution is significantly positive only for the standardized decoder in the UnRel evaluation. It is not significant for the original or balanced decoder.*
@@ -34,7 +34,7 @@ Full tables, statistics and figure captions are in [`experiments/RESULTS.md`](ex
 
 *Note: Bottle is omitted because the UnRel annotations contain no ground truth instances for it.*
 
-- We tried several variations of the decoder. M1/M2 use the original max-margin fit, with object context alone or plus phrase context. M3/M4 use balanced training without or with phrase candidates. M5/M6 use standardized overlap-only context, without or with phrases. Balanced or standardized overlap-only variants generally score closer to NMS than the original variants, but the ranking changes across datasets. On UnRel, M4 with balanced + phrase reaches 80.31% and +0.27 point gain compared with balanced + object for core category mAP, with NMS being 81.14%. On UIUC, M3 is 86.73%, slightly surpassing NMS, while adding phrase context lowers M4 to 85.99%.
+- We tried several variations of the paper-adapted decoder. M1/M2 use the original max-margin fit, with object context alone or plus phrase context. M3/M4 use balanced training without or with phrase candidates. M5/M6 use standardized overlap-only context, without or with phrases. Balanced or standardized overlap-only variants generally score closer to NMS than the original variants, but the ranking changes across datasets. On UnRel, M4 with balanced + phrase reaches 80.31% and +0.27 point gain compared with balanced + object for core category mAP, with NMS being 81.14%. On UIUC, M3 is 86.73%, slightly surpassing NMS, while adding phrase context lowers M4 to 85.99%.
 
 | Decoder variant | UIUC core mAP@0.5 | UnRel core mAP@0.5 |
 |---|---:|---:|
@@ -46,18 +46,21 @@ Full tables, statistics and figure captions are in [`experiments/RESULTS.md`](ex
 | M5 · Standardized, object context | 84.76% | 72.75% |
 | M6 · Standardized, object + phrase context | 85.20% | 77.70% |
 
-- Looking closer at the decoder comparison with NMS. On COCO-OOC, the paper-adpated decoder reaches 37.3% all-category mAP @0.5 versus 27.8% for NMS. On VOC2007 it's 66.3% versus 75.3%, and on ContextShift's original images it scores 61.4% versus 68.8%.
+- For the external dataset comparison, the balanced paper-adapted decoder without phrase context still underperformed NMS on VOC 2007, scoring 66.3% versus 75.3%, and on ContextShift's original images, scoring 61.4% versus 68.8%. However, COCO-OOC was the exception, where M3 achieved 37.3% all-category mAP@0.5, 9.5 percentage points above NMS at 27.8% (paired image-bootstrap 95% CI for the gain: +5.2 to +12.0 points). The COCO-OOC evaluation included only 32 images, which limits how confidently this result can be generalized. Comparing a richer set of decoder variants on UnRel using core mAP@0.5, averaged over person, bicycle, and horse, we get:
 
 | Method | Core mAP@0.5 on UnRel |
 |---|---:|
 | NMS | 81.14% |
+| Balanced paper-adapted decoder without phrases (M3) | 80.04% |
 | Balanced paper-adapted decoder with phrases (M4) | 80.31% |
 | Scene context | 79.56% |
 | Class co-occurrence | 80.07% |
 | Always-on relation fusion | 81.53% |
 | Learned gate | 81.46% |
 
-- Binary rejection idea from paper does not work very well. Adding it to the decoder makes the performance significantly poorer, even with threshold variations.
+*Note: Core mAP@0.5 is the mean AP@0.5 for person, bicycle, and horse. The all-category UnRel results are reported separately.*
+
+Phrase context had decoder-dependent effects on UnRel. Its gain was not significant for the balanced decoder (M3/M4), but was positive for the standardized decoder (M5/M6). On the three core classes, always-on relation fusion and the learned gate had slightly higher point estimates than NMS (81.53% and 81.46% respectively, versus 81.14%). These are just core class results, and on UnRel's all-category mAP, both methods remain below NMS (61.79% and 61.92% versus 65.60%). In conclusion, visual phrases did not provide a reliable general improvement in our experiments, and phrase context helped only one decoder configuration on UnRel without beating NMS.
 
 ## Repository layout
 
