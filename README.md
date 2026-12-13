@@ -15,52 +15,26 @@ Full tables, statistics and figure captions are in [`experiments/RESULTS.md`](ex
 
 ![Change in object AP from explicit relational context across nine detectors](figures/fig2_detector_sweep.png)
 
-- Including visual phrases does not improve overall accuracy rate following the original paper's decoding algorithm on modern detector results. On dataset specific examination, the adapted contextual decoder transfers unevenly to UnRel. On the person, bicycle and horse categories, the standardized decoder with phrase context scores 77.70% core mAP@0.5, which is 4.95 points more compared with the same decoder without phrase context (95% paired bootstrap CI: +2.25 to +6.81). However, it remains below NMS at 81.14%. Phrase context does not significantly improve the original or balanced decoder variants. These results suggest that phrases can help a particular contextual decoder configuration.
-<img width="1681" height="658" alt="phrase_contribution_unrel" src="https://github.com/user-attachments/assets/4152519b-515d-4448-8ae2-facb928be5a0" />
+- **Contextual decoder design matters.** We adapt the original paper's contextual representation into a residual decoder that preserves detector confidence and learns an additive contextual correction. On UIUC with Faster R-CNN ResNet-50, the residual decoder with object and phrase context achieves 65.62% eight-class mAP@0.5, compared with 62.23% for hard NMS and 56.20% for always-on relation rescoring (B6). The improvement over hard NMS is +3.38 AP points (95% paired bootstrap CI: +1.73 to +5.54), although performance on the three core categories does not improve.
 
-*Note: Phrase context's contribution is significantly positive only for the standardized decoder in the UnRel evaluation. It is not significant for the original or balanced decoder.*
-
-- Which objects benefit from visual phrases: Phrase context has mixed and category specific effects. It raises AP for bicycle, horse, car, and chair in this comparison, but lowers it for person, dog, and especially couch. Notice that the person category again suffers from adding visual phrases, which is consistent with the category-specific pattern we observed in our previous modern detector benchmark.
-
-| Category | NMS | Object context (M3) | Object + phrase (M4) | Phrase contribution |
-|---|---:|---:|---:|---:|
-| Person | 88.83% | 87.70% | 85.32% | −2.38 pp |
-| Bicycle | 75.47% | 74.04% | 76.43% | +2.39 pp |
-| Horse | 79.11% | 78.39% | 79.20% | +0.81 pp |
-| Car | 50.38% | 50.02% | 51.87% | +1.85 pp |
-| Dog | 84.53% | 79.77% | 76.81% | −2.96 pp |
-| Chair | 28.26% | 9.82% | 10.13% | +0.31 pp |
-| Couch | 52.64% | 38.54% | 24.29% | −14.24 pp |
-
-*Note: Bottle is omitted because the UnRel annotations contain no ground truth instances for it.*
-
-- We tried several variations of the paper-adapted decoder. M1/M2 use the original max-margin fit, with object context alone or plus phrase context. M3/M4 use balanced training without or with phrase candidates. M5/M6 use standardized overlap-only context, without or with phrases. Balanced or standardized overlap-only variants generally score closer to NMS than the original variants, but the ranking changes across datasets. On UnRel, M4 with balanced + phrase reaches 80.31% and +0.27 point gain compared with balanced + object for core category mAP, with NMS being 81.14%. On UIUC, M3 is 86.73%, slightly surpassing NMS, while adding phrase context lowers M4 to 85.99%.
-
-| Decoder variant | UIUC core mAP@0.5 | UnRel core mAP@0.5 |
+| Method | Core 3 mAP@0.5 | All 8 mAP@0.5 |
 |---|---:|---:|
-| M0 · NMS | 86.61% | 81.14% |
-| M1 · Original, object context | 69.71% | 65.50% |
-| M2 · Original, object + phrase context | 69.38% | 67.98% |
-| M3 · Balanced, object context | 86.73% | 80.04% |
-| M4 · Balanced, object + phrase context | 85.99% | 80.31% |
-| M5 · Standardized, object context | 84.76% | 72.75% |
-| M6 · Standardized, object + phrase context | 85.20% | 77.70% |
+| Hard NMS | 86.61% | 62.23% |
+| Soft NMS | 86.75% | 62.50% |
+| B4 · Scene context | 85.39% | 57.21% |
+| B6 · Scene + relation context | 86.02% | 56.20% |
+| Hard residual · Object context | 86.57% | 64.20% |
+| Hard residual · Object + phrase context | 86.05% | **65.62%** |
+| Soft residual · Object context | **87.55%** | 64.13% |
+| Soft residual · Object + phrase context | 87.19% | 65.61% |
 
-- For the external dataset comparison, the balanced paper-adapted decoder without phrase context still underperformed NMS on VOC 2007, scoring 66.3% versus 75.3%, and on ContextShift's original images, scoring 61.4% versus 68.8%. However, COCO-OOC was the exception, where M3 achieved 37.3% all-category mAP@0.5, 9.5 percentage points above NMS at 27.8% (paired image-bootstrap 95% CI for the gain: +5.2 to +12.0 points). The COCO-OOC evaluation included only 32 images, which limits how confidently this result can be generalized. Comparing a richer set of decoder variants on UnRel using core mAP@0.5, averaged over person, bicycle, and horse, we get:
+*All results use the 1,544-image UIUC test split with Faster R-CNN ResNet-50. Core categories are person, bicycle, and horse.*
 
-| Method | Core mAP@0.5 on UnRel |
-|---|---:|
-| NMS | 81.14% |
-| Balanced paper-adapted decoder without phrases (M3) | 80.04% |
-| Balanced paper-adapted decoder with phrases (M4) | 80.31% |
-| Scene context | 79.56% |
-| Class co-occurrence | 80.07% |
-| Always-on relation fusion | 81.53% |
-| Learned gate | 81.46% |
+- **The contribution of visual phrases is category-dependent.** Adding phrase context to the residual decoder increases eight-class mAP by 1.42 and 1.47 points under hard NMS and soft NMS respectively. The direction of the category-specific changes is consistent across both configurations: chair, bottle, car, and horse benefit, while person, bicycle, dog, and couch decline, suggesting that phrase context is useful selectively rather than uniformly.
 
-*Note: Core mAP@0.5 is the mean AP@0.5 for person, bicycle, and horse. The all-category UnRel results are reported separately.*
+- **Contextual rescoring disproportionately promotes poorly localized and duplicate detections.** Our error taxonomy shows that always-on rescoring produces a net increase in localization-related false-positive events (+108 for ResNet-50, +40 for MobileNet) and duplicate-related false-positive events (+30 for ResNet-50, +20 for MobileNet). A learned gate reduces both types of errors. Context changes the acceptance of existing candidates rather than their bounding-box geometry.
 
-Phrase context had decoder-dependent effects on UnRel. Its gain was not significant for the balanced decoder (M3/M4), but was positive for the standardized decoder (M5/M6). On the three core classes, always-on relation fusion and the learned gate had slightly higher point estimates than NMS (81.53% and 81.46% respectively, versus 81.14%). These are just core class results, and on UnRel's all-category mAP, both methods remain below NMS (61.79% and 61.92% versus 65.60%). In conclusion, visual phrases did not provide a reliable general improvement in our experiments, and phrase context helped only one decoder configuration on UnRel without beating NMS.
+- **Natural relation misbinding occurs, but annotation disagreement alone is insufficient to identify it.** Human-verified visual review of 87 heuristic-flagged HICO-DET predictions confirms 17 genuine misbindings (11 wrong-object and 6 wrong-human associations), while 51 predictions are visually valid. The confirmed fraction of 19.54% is conditional on heuristic selection, not an overall misbinding rate.
 
 ## Repository layout
 
@@ -112,7 +86,7 @@ The LaMa-edited images are also not committed because they are derived from thes
 
 ## Status
 
-The experiments are complete. The UIUC paper's decoding method has been implemented. The error taxonomy with example images and adapted decoder with improved performance are still in progress.
+The experiments are complete. The UIUC paper's decoding method has been implemented. The error taxonomy with example images and adapted decoder with improved performance have been completed.
 
 ## License
 
